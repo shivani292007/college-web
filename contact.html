@@ -1,0 +1,399 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Contact Us – STAR COLLEGE</title>
+  <link rel="stylesheet" href="contact.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;600;700;900&family=Raleway:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+</head>
+<body>
+
+  <!-- BACK TO TOP -->
+  <button id="backToTop" aria-label="Back to top"><i class="fas fa-chevron-up"></i></button>
+
+  <!-- NAVBAR -->
+  <header class="navbar" id="navbar">
+    <div class="nav-container">
+      <a href="index.html" class="nav-logo">
+        <div class="logo-emblem">
+          <span class="logo-star">&#9733;</span>
+        </div>
+        <div class="logo-text">
+          <span class="logo-title">STAR COLLEGE</span>
+          <span class="logo-sub">of Engineering &amp; Technology</span>
+        </div>
+      </a>
+      <nav class="nav-links" id="navLinks">
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="department.html">Departments</a>
+        <a href="admissions.html">Admissions</a>
+        <a href="placements.html">Placements</a>
+        <a href="contact.html" class="active">Contact</a>
+      </nav>
+      <button class="hamburger" id="hamburger" aria-label="Toggle menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <!-- HERO SECTION -->
+  <section class="hero-section">
+    <div class="hero-bg-overlay"></div>
+    <div class="hero-particles" id="heroParticles"></div>
+    <div class="hero-content">
+      <div class="hero-badge">
+        <span class="hero-badge-star">&#9733;</span> CONNECT WITH US
+      </div>
+      <h1 class="hero-heading">Contact <span class="gold-text">STAR COLLEGE</span></h1>
+      <p class="hero-subheading">Get in touch with us regarding admissions, academics, placements and student support.</p>
+      <div class="hero-buttons">
+        <a href="tel:+919876543210" class="btn btn-primary"><i class="fas fa-phone-alt"></i> Call Us</a>
+        <a href="mailto:info@starcollege.edu.in" class="btn btn-outline"><i class="fas fa-envelope"></i> Email Us</a>
+      </div>
+    </div>
+    <div class="hero-scroll-indicator">
+      <span></span>
+      <span></span>
+      <span></span>
+    </div>
+  </section>
+
+  <!-- CONTACT INFO CARDS -->
+  <section class="contact-info-section section-pad">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-label">REACH OUT</span>
+        <h2 class="section-title">Our Contact <span class="gold-text">Details</span></h2>
+        <div class="section-divider"><span></span><i class="fas fa-star"></i><span></span></div>
+      </div>
+      <div class="info-cards-grid">
+        <div class="info-card" data-delay="0">
+          <div class="info-card-icon"><i class="fas fa-map-marker-alt"></i></div>
+          <h3>Our Address</h3>
+          <p>
+            STAR COLLEGE OF ENGINEERING &amp; TECHNOLOGY<br/>
+            No.1 Star Campus Road<br/>
+            Madurai – 625014<br/>
+            Tamil Nadu, India
+          </p>
+        </div>
+        <div class="info-card" data-delay="150">
+          <div class="info-card-icon"><i class="fas fa-phone-alt"></i></div>
+          <h3>Phone Numbers</h3>
+          <p>
+            <a href="tel:+919876543210" class="contact-link"><i class="fas fa-phone"></i> +91 98765 43210</a>
+            <a href="tel:+919123456780" class="contact-link"><i class="fas fa-phone"></i> +91 91234 56780</a>
+          </p>
+        </div>
+        <div class="info-card" data-delay="300">
+          <div class="info-card-icon"><i class="fas fa-envelope"></i></div>
+          <h3>Email Us</h3>
+          <p>
+            <a href="mailto:info@starcollege.edu.in" class="contact-link"><i class="fas fa-at"></i> info@starcollege.edu.in</a>
+            <a href="mailto:admissions@starcollege.edu.in" class="contact-link"><i class="fas fa-at"></i> admissions@starcollege.edu.in</a>
+            <a href="mailto:placements@starcollege.edu.in" class="contact-link"><i class="fas fa-at"></i> placements@starcollege.edu.in</a>
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT FORM -->
+  <section class="contact-form-section section-pad">
+    <div class="container">
+      <div class="form-grid">
+        <div class="form-left">
+          <span class="section-label">WRITE TO US</span>
+          <h2 class="section-title">Send Us a <span class="gold-text">Message</span></h2>
+          <div class="section-divider left-align"><span></span><i class="fas fa-star"></i><span></span></div>
+          <p class="form-desc">Have a question or need more information? Fill out the form and our team will get back to you within 24 hours.</p>
+          <div class="form-hours">
+            <div class="hours-item">
+              <i class="fas fa-clock gold-text"></i>
+              <div>
+                <strong>Office Hours</strong>
+                <span>Mon – Sat: 9:00 AM – 5:00 PM</span>
+              </div>
+            </div>
+            <div class="hours-item">
+              <i class="fas fa-headset gold-text"></i>
+              <div>
+                <strong>Support</strong>
+                <span>Available 24/7 via Email</span>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="form-right">
+          <form id="contactForm" novalidate>
+            <div class="form-row">
+              <div class="form-group">
+                <label for="fullName">Full Name <span class="req">*</span></label>
+                <input type="text" id="fullName" name="fullName" placeholder="Enter your full name" />
+                <span class="error-msg" id="fullNameError"></span>
+              </div>
+              <div class="form-group">
+                <label for="email">Email Address <span class="req">*</span></label>
+                <input type="email" id="email" name="email" placeholder="Enter your email" />
+                <span class="error-msg" id="emailError"></span>
+              </div>
+            </div>
+            <div class="form-row">
+              <div class="form-group">
+                <label for="phone">Phone Number <span class="req">*</span></label>
+                <input type="tel" id="phone" name="phone" placeholder="Enter your phone number" />
+                <span class="error-msg" id="phoneError"></span>
+              </div>
+              <div class="form-group">
+                <label for="subject">Subject <span class="req">*</span></label>
+                <select id="subject" name="subject">
+                  <option value="">Select a subject</option>
+                  <option value="admissions">Admissions Enquiry</option>
+                  <option value="placements">Placement Information</option>
+                  <option value="academics">Academic Query</option>
+                  <option value="hostel">Hostel & Facilities</option>
+                  <option value="other">Other</option>
+                </select>
+                <span class="error-msg" id="subjectError"></span>
+              </div>
+            </div>
+            <div class="form-group full-width">
+              <label for="message">Message <span class="req">*</span></label>
+              <textarea id="message" name="message" rows="5" placeholder="Write your message here..."></textarea>
+              <span class="error-msg" id="messageError"></span>
+            </div>
+            <button type="submit" class="btn btn-primary btn-full">
+              <i class="fas fa-paper-plane"></i> Send Message
+            </button>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SUCCESS POPUP -->
+  <div class="popup-overlay" id="successPopup">
+    <div class="popup-card">
+      <div class="popup-icon"><i class="fas fa-check-circle"></i></div>
+      <h3>Message Sent Successfully!</h3>
+      <p>Thank you for reaching out to STAR COLLEGE. Our team will get back to you shortly.</p>
+      <button class="btn btn-primary" id="closePopup">Close</button>
+    </div>
+  </div>
+
+  <!-- DEPARTMENT CONTACTS -->
+  <section class="dept-contacts-section section-pad">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-label">DEPARTMENTS</span>
+        <h2 class="section-title">Department <span class="gold-text">Contacts</span></h2>
+        <div class="section-divider"><span></span><i class="fas fa-star"></i><span></span></div>
+      </div>
+      <div class="dept-cards-grid">
+        <div class="dept-card">
+          <div class="dept-icon"><i class="fas fa-user-graduate"></i></div>
+          <h4>Admissions Office</h4>
+          <p>For all admission-related queries and application assistance.</p>
+          <a href="mailto:admissions@starcollege.edu.in" class="dept-link"><i class="fas fa-envelope"></i> Contact</a>
+        </div>
+        <div class="dept-card">
+          <div class="dept-icon"><i class="fas fa-briefcase"></i></div>
+          <h4>Placement Cell</h4>
+          <p>Corporate partnerships, recruitment drives and career guidance.</p>
+          <a href="mailto:placements@starcollege.edu.in" class="dept-link"><i class="fas fa-envelope"></i> Contact</a>
+        </div>
+        <div class="dept-card">
+          <div class="dept-icon"><i class="fas fa-university"></i></div>
+          <h4>Principal Office</h4>
+          <p>Administrative matters, policy queries and official correspondence.</p>
+          <a href="mailto:principal@starcollege.edu.in" class="dept-link"><i class="fas fa-envelope"></i> Contact</a>
+        </div>
+        <div class="dept-card">
+          <div class="dept-icon"><i class="fas fa-home"></i></div>
+          <h4>Hostel Office</h4>
+          <p>Accommodation bookings, hostel rules and student welfare.</p>
+          <a href="mailto:hostel@starcollege.edu.in" class="dept-link"><i class="fas fa-envelope"></i> Contact</a>
+        </div>
+        <div class="dept-card">
+          <div class="dept-icon"><i class="fas fa-book-open"></i></div>
+          <h4>Library</h4>
+          <p>Book reservations, digital resources and library membership.</p>
+          <a href="mailto:library@starcollege.edu.in" class="dept-link"><i class="fas fa-envelope"></i> Contact</a>
+        </div>
+        <div class="dept-card">
+          <div class="dept-icon"><i class="fas fa-file-alt"></i></div>
+          <h4>Examination Cell</h4>
+          <p>Exam schedules, hall tickets and results-related queries.</p>
+          <a href="mailto:exams@starcollege.edu.in" class="dept-link"><i class="fas fa-envelope"></i> Contact</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SOCIAL MEDIA -->
+  <section class="social-section section-pad">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-label">STAY CONNECTED</span>
+        <h2 class="section-title">Follow Us on <span class="gold-text">Social Media</span></h2>
+        <div class="section-divider"><span></span><i class="fas fa-star"></i><span></span></div>
+      </div>
+      <div class="social-cards">
+        <a href="https://www.linkedin.com" target="_blank" rel="noopener" class="social-card linkedin">
+          <i class="fab fa-linkedin-in"></i>
+          <span>LinkedIn</span>
+          <small>Follow our page</small>
+        </a>
+        <a href="https://www.instagram.com" target="_blank" rel="noopener" class="social-card instagram">
+          <i class="fab fa-instagram"></i>
+          <span>Instagram</span>
+          <small>See our stories</small>
+        </a>
+        <a href="https://www.youtube.com" target="_blank" rel="noopener" class="social-card youtube">
+          <i class="fab fa-youtube"></i>
+          <span>YouTube</span>
+          <small>Watch our videos</small>
+        </a>
+        <a href="https://www.facebook.com" target="_blank" rel="noopener" class="social-card facebook">
+          <i class="fab fa-facebook-f"></i>
+          <span>Facebook</span>
+          <small>Like our page</small>
+        </a>
+        <a href="https://wa.me/919876543210" target="_blank" rel="noopener" class="social-card whatsapp">
+          <i class="fab fa-whatsapp"></i>
+          <span>WhatsApp</span>
+          <small>Chat with us</small>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ SECTION -->
+  <section class="faq-section section-pad">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-label">FAQ</span>
+        <h2 class="section-title">Frequently Asked <span class="gold-text">Questions</span></h2>
+        <div class="section-divider"><span></span><i class="fas fa-star"></i><span></span></div>
+      </div>
+      <div class="faq-list">
+        <div class="faq-item">
+          <button class="faq-question" aria-expanded="false">
+            <span>How can I apply to STAR COLLEGE?</span>
+            <i class="fas fa-chevron-down faq-icon"></i>
+          </button>
+          <div class="faq-answer">
+            <p>You can apply online through our admissions portal by visiting the Admissions page. Fill in the application form, upload required documents and pay the application fee. Our admissions team will review and contact you within 3–5 working days.</p>
+          </div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-question" aria-expanded="false">
+            <span>Is hostel accommodation available for students?</span>
+            <i class="fas fa-chevron-down faq-icon"></i>
+          </button>
+          <div class="faq-answer">
+            <p>Yes, STAR COLLEGE provides separate hostel facilities for boys and girls with modern amenities including Wi-Fi, 24-hour security, dining hall and recreational areas. Hostel allocation is done on a first-come, first-served basis. Contact the Hostel Office for availability.</p>
+          </div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-question" aria-expanded="false">
+            <span>How can I contact the admissions department?</span>
+            <i class="fas fa-chevron-down faq-icon"></i>
+          </button>
+          <div class="faq-answer">
+            <p>You can reach the Admissions Office via email at admissions@starcollege.edu.in or call us at +91 98765 43210. Office hours are Monday to Saturday, 9:00 AM to 5:00 PM. You may also use the contact form on this page and select "Admissions Enquiry" as the subject.</p>
+          </div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-question" aria-expanded="false">
+            <span>Are placement opportunities available for students?</span>
+            <i class="fas fa-chevron-down faq-icon"></i>
+          </button>
+          <div class="faq-answer">
+            <p>Absolutely! STAR COLLEGE has a dedicated Placement Cell that connects students with top companies. We conduct regular campus drives, training programs and mock interviews. Our placement record reflects partnerships with 200+ companies and an excellent placement rate for eligible students.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA SECTION -->
+  <section class="cta-section">
+    <div class="cta-overlay"></div>
+    <div class="cta-content">
+      <div class="cta-star">&#9733;</div>
+      <h2>Ready To Join <span class="gold-text">STAR COLLEGE?</span></h2>
+      <p>Take the first step towards a brilliant future. Apply now and explore our world-class departments.</p>
+      <div class="cta-buttons">
+        <a href="admissions.html" class="btn btn-primary"><i class="fas fa-pen-nib"></i> Apply Now</a>
+        <a href="departments.html" class="btn btn-outline"><i class="fas fa-building"></i> Explore Departments</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="footer-top">
+      <div class="container footer-grid">
+        <div class="footer-brand">
+          <a href="index.html" class="nav-logo">
+            <div class="logo-emblem small">
+              <span class="logo-star">&#9733;</span>
+            </div>
+            <div class="logo-text">
+              <span class="logo-title">STAR COLLEGE</span>
+              <span class="logo-sub">of Engineering &amp; Technology</span>
+            </div>
+          </a>
+          <p class="footer-tagline">Empowering minds, shaping futures. Excellence in education since 2005.</p>
+          <div class="footer-social">
+            <a href="https://www.linkedin.com" target="_blank" rel="noopener" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+            <a href="https://www.instagram.com" target="_blank" rel="noopener" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+            <a href="https://www.youtube.com" target="_blank" rel="noopener" aria-label="YouTube"><i class="fab fa-youtube"></i></a>
+            <a href="https://www.facebook.com" target="_blank" rel="noopener" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+          </div>
+        </div>
+        <div class="footer-links-col">
+          <h4>Quick Links</h4>
+          <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About Us</a></li>
+            <li><a href="department.html">Departments</a></li>
+            <li><a href="admissions.html">Admissions</a></li>
+            <li><a href="placements.html">Placements</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+        </div>
+        <div class="footer-links-col">
+          <h4>Departments</h4>
+          <ul>
+            <li><a href="#">Computer Science</a></li>
+            <li><a href="#">Mechanical Engineering</a></li>
+            <li><a href="#">Civil Engineering</a></li>
+            <li><a href="#">Electrical Engineering</a></li>
+            <li><a href="#">Electronics & Comm.</a></li>
+            <li><a href="#">Information Technology</a></li>
+          </ul>
+        </div>
+        <div class="footer-contact-col">
+          <h4>Contact Us</h4>
+          <div class="footer-contact-item"><i class="fas fa-map-marker-alt"></i><span>No.1 Star Campus Road, Madurai – 625014, Tamil Nadu</span></div>
+          <div class="footer-contact-item"><i class="fas fa-phone-alt"></i><span><a href="tel:+919876543210">+91 98765 43210</a></span></div>
+          <div class="footer-contact-item"><i class="fas fa-envelope"></i><span><a href="mailto:info@starcollege.edu.in">info@starcollege.edu.in</a></span></div>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <div class="container">
+        <p>&copy; 2025 STAR COLLEGE of Engineering &amp; Technology. All Rights Reserved.</p>
+        <p>Designed with <i class="fas fa-heart" style="color:var(--gold)"></i> for Academic Excellence</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="contact.js"></script>
+</body>
+</html>

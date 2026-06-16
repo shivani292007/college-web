@@ -1,0 +1,776 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Departments – Star College</title>
+  <link rel="stylesheet" href="department.css"/>
+  <link rel="preconnect" href="https://fonts.googleapis.com"/>
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=DM+Sans:wght@300;400;500;600&family=Playfair+Display:ital,wght@0,700;1,400&display=swap" rel="stylesheet"/>
+</head>
+<body>
+
+<!-- ═══════════════════ NAVBAR ═══════════════════ -->
+<nav class="navbar" id="navbar">
+  <div class="nav-inner">
+      <a href="index.html" class="nav-logo">
+        <div class="logo-emblem">
+          <svg width="44" height="44" viewBox="0 0 44 44" fill="none">
+            <polygon points="22,2 26,16 40,16 29,25 33,39 22,30 11,39 15,25 4,16 18,16" fill="none" stroke="url(#starGrad)" stroke-width="1.8"/>
+            <polygon points="22,8 25,17 34,17 27,22 30,31 22,26 14,31 17,22 10,17 19,17" fill="url(#starGrad)" opacity="0.25"/>
+            <defs>
+              <linearGradient id="starGrad" x1="4" y1="2" x2="40" y2="39">
+                <stop offset="0%" stop-color="#C9A84C"/>
+                <stop offset="100%" stop-color="#E8D48B"/>
+              </linearGradient>
+            </defs>
+          </svg>
+        </div>
+        <div class="logo-text">
+          <span class="logo-name">STAR COLLEGE</span>
+          <span class="logo-tagline">of Engineering & Technology</span>
+        </div>
+      </a>
+
+    <ul class="nav-links" id="navLinks">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="about.html">About</a></li>
+      <li><a href="department.html" class="active">Departments</a></li>
+      <li><a href="admissions.html">Admissions</a></li>
+      <li><a href="placements.html">Placements</a></li>
+      <li><a href="contact.html">Contact</a></li>
+    </ul>
+
+    <button class="hamburger" id="hamburger" aria-label="Toggle menu">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</nav>
+
+<!-- ═══════════════════ HERO ═══════════════════ -->
+<section class="hero" id="hero">
+  <div class="hero-bg">
+    <img src="images/departments-banner.jpg" alt="Departments Banner" class="hero-img"/>
+    <div class="hero-overlay"></div>
+    <div class="hero-grid-lines"></div>
+  </div>
+
+  <div class="hero-content">
+    <p class="hero-pre">Academic Excellence Since 1995</p>
+    <h1 class="hero-title">
+      <span class="typewriter" id="typewriter"></span>
+    </h1>
+    <p class="hero-sub">Seven world-class departments shaping the engineers, innovators, and leaders of tomorrow.</p>
+    <div class="hero-cta-row">
+      <a href="admissions.html" class="btn-gold">Apply Now</a>
+      <a href="#departments" class="btn-outline">Explore Departments</a>
+    </div>
+  </div>
+
+  <div class="hero-scroll-hint">
+    <span class="scroll-label">Scroll</span>
+    <div class="scroll-line"></div>
+  </div>
+</section>
+
+<!-- ═══════════════════ INTRO ═══════════════════ -->
+<section class="intro-section" id="intro">
+  <div class="container">
+    <div class="intro-grid">
+      <div class="intro-text reveal">
+        <span class="section-tag">Academic Excellence</span>
+        <h2 class="section-title">Where Knowledge<br/><em>Meets Innovation</em></h2>
+        <p>Star College's seven engineering departments combine rigorous academics with industry-aligned curricula, cutting-edge laboratories, and world-class faculty mentorship. Our graduates lead at Fortune 500 companies, cutting-edge research labs, and pioneering startups globally.</p>
+        <p>Each department is accredited by NBA and NAAC, offering state-of-the-art infrastructure, active industry partnerships, and a research culture that transforms students into problem-solvers.</p>
+        <a href="about.html" class="text-link">Learn About Our Legacy →</a>
+      </div>
+      <div class="intro-image reveal">
+        <div class="img-frame">
+          <img src="college building.jpg" alt="Academic Building"/>
+          <div class="img-badge">
+            <span class="badge-num">28+</span>
+            <span class="badge-label">Years of Excellence</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════════════ COUNTERS ═══════════════════ -->
+<section class="counters-section">
+  <div class="counters-bg-img">
+    <img src="images/students-campus.jpg" alt="Campus"/>
+    <div class="counters-overlay"></div>
+  </div>
+  <div class="container">
+    <div class="counters-grid">
+      <div class="counter-item reveal">
+        <span class="counter-num" data-target="5000">0</span><span class="counter-plus">+</span>
+        <span class="counter-label">Students</span>
+      </div>
+      <div class="counter-item reveal">
+        <span class="counter-num" data-target="100">0</span><span class="counter-plus">+</span>
+        <span class="counter-label">Faculty Members</span>
+      </div>
+      <div class="counter-item reveal">
+        <span class="counter-num" data-target="50">0</span><span class="counter-plus">+</span>
+        <span class="counter-label">Laboratories</span>
+      </div>
+      <div class="counter-item reveal">
+        <span class="counter-num" data-target="200">0</span><span class="counter-plus">+</span>
+        <span class="counter-label">Projects Completed</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════════════ DEPARTMENT CARDS ═══════════════════ -->
+<section class="departments-section" id="departments">
+  <div class="container">
+    <div class="section-header reveal">
+      <span class="section-tag">Our Disciplines</span>
+      <h2 class="section-title">Departments of <em>Engineering</em></h2>
+      <p class="section-sub">Click "Learn More" to explore each department's vision, labs, faculty and careers.</p>
+    </div>
+
+    <div class="dept-grid">
+
+      <!-- CSE -->
+      <article class="dept-card reveal" id="card-cse">
+        <div class="dept-card-img">
+          <img src="cse department.jpg" alt="Computer Science Engineering"/>
+          <div class="dept-card-badge">CSE</div>
+        </div>
+        <div class="dept-card-body">
+          <h3>Computer Science &amp; Engineering</h3>
+          <p>The flagship department offering cutting-edge programs in algorithms, software systems, cloud computing, cybersecurity and distributed systems.</p>
+          <button class="btn-learn" data-dept="cse">Learn More <span class="btn-arrow">↓</span></button>
+        </div>
+        <div class="dept-expand" id="expand-cse">
+          <div class="expand-inner">
+            <div class="expand-grid">
+              <div class="expand-col">
+                <h4>🎯 Vision</h4>
+                <p>To be a globally recognized center for computer science education, research, and innovation that empowers students to lead the digital revolution.</p>
+                <h4>🚀 Mission</h4>
+                <ul>
+                  <li>Deliver world-class curriculum aligned with industry needs</li>
+                  <li>Foster research, innovation and entrepreneurship</li>
+                  <li>Build ethical, inclusive technology leaders</li>
+                </ul>
+                <h4>🏢 Top Recruiters</h4>
+                <div class="recruiter-tags">
+                  <span>Google</span><span>Microsoft</span><span>Amazon</span><span>Infosys</span><span>TCS</span><span>Wipro</span><span>HCL</span><span>Zoho</span>
+                </div>
+              </div>
+              <div class="expand-col">
+                <h4>🔬 Laboratories</h4>
+                <ul>
+                  <li>Advanced Programming Lab</li>
+                  <li>Cloud Computing Lab</li>
+                  <li>Cybersecurity Research Lab</li>
+                  <li>AI & ML Lab</li>
+                  <li>Internet of Things Lab</li>
+                </ul>
+                <h4>💼 Career Opportunities</h4>
+                <ul>
+                  <li>Software Engineer / Architect</li>
+                  <li>Data Scientist / ML Engineer</li>
+                  <li>Cloud Solutions Architect</li>
+                  <li>Cybersecurity Analyst</li>
+                  <li>Full-Stack Developer</li>
+                </ul>
+              </div>
+            </div>
+            <h4>🏆 Student Achievements</h4>
+            <p>Our CSE students have won Smart India Hackathon 2023, secured internships at FAANG companies, published 40+ research papers, and launched 12 funded startups in the past 3 years.</p>
+          </div>
+        </div>
+      </article>
+
+      <!-- AI & DS -->
+      <article class="dept-card reveal" id="card-aids">
+        <div class="dept-card-img">
+          <img src="aids department.jpg" alt="Artificial Intelligence & Data Science"/>
+          <div class="dept-card-badge">AI&DS</div>
+        </div>
+        <div class="dept-card-body">
+          <h3>Artificial Intelligence &amp; Data Science</h3>
+          <p>A future-forward department exploring machine learning, neural networks, big data analytics, computer vision, and NLP at the frontier of innovation.</p>
+          <button class="btn-learn" data-dept="aids">Learn More <span class="btn-arrow">↓</span></button>
+        </div>
+        <div class="dept-expand" id="expand-aids">
+          <div class="expand-inner">
+            <div class="expand-grid">
+              <div class="expand-col">
+                <h4>🎯 Vision</h4>
+                <p>To pioneer artificial intelligence education and research that addresses real-world challenges through data-driven innovation.</p>
+                <h4>🚀 Mission</h4>
+                <ul>
+                  <li>Develop AI-ready graduates with hands-on deep learning expertise</li>
+                  <li>Collaborate with industry on applied AI research</li>
+                  <li>Promote responsible and ethical AI development</li>
+                </ul>
+                <h4>🏢 Top Recruiters</h4>
+                <div class="recruiter-tags">
+                  <span>OpenAI</span><span>NVIDIA</span><span>IBM</span><span>Accenture</span><span>Fractal</span><span>Mu Sigma</span><span>Tiger Analytics</span>
+                </div>
+              </div>
+              <div class="expand-col">
+                <h4>🔬 Laboratories</h4>
+                <ul>
+                  <li>Deep Learning Research Lab</li>
+                  <li>Computer Vision Lab</li>
+                  <li>NLP & Speech Processing Lab</li>
+                  <li>Big Data Analytics Lab</li>
+                  <li>Robotics & Automation Lab</li>
+                </ul>
+                <h4>💼 Career Opportunities</h4>
+                <ul>
+                  <li>AI Research Scientist</li>
+                  <li>Data Engineer / Analyst</li>
+                  <li>ML Operations Engineer</li>
+                  <li>Business Intelligence Developer</li>
+                  <li>Quantitative Analyst</li>
+                </ul>
+              </div>
+            </div>
+            <h4>🏆 Student Achievements</h4>
+            <p>AI&DS students have won Kaggle competitions, built award-winning healthcare AI projects, and secured top placements at analytics firms with packages up to ₹18 LPA.</p>
+          </div>
+        </div>
+      </article>
+
+      <!-- IT -->
+      <article class="dept-card reveal" id="card-it">
+        <div class="dept-card-img">
+          <img src="information technology department.jpg" alt="Information Technology"/>
+          <div class="dept-card-badge">IT</div>
+        </div>
+        <div class="dept-card-body">
+          <h3>Information Technology</h3>
+          <p>Bridging technology and business, the IT department specializes in enterprise systems, web technologies, database management and IT project management.</p>
+          <button class="btn-learn" data-dept="it">Learn More <span class="btn-arrow">↓</span></button>
+        </div>
+        <div class="dept-expand" id="expand-it">
+          <div class="expand-inner">
+            <div class="expand-grid">
+              <div class="expand-col">
+                <h4>🎯 Vision</h4>
+                <p>To shape skilled IT professionals who can seamlessly integrate technology into enterprise ecosystems and drive digital transformation.</p>
+                <h4>🚀 Mission</h4>
+                <ul>
+                  <li>Provide strong foundations in both software and systems</li>
+                  <li>Foster enterprise solution development skills</li>
+                  <li>Build industry-ready project managers and architects</li>
+                </ul>
+                <h4>🏢 Top Recruiters</h4>
+                <div class="recruiter-tags">
+                  <span>Cognizant</span><span>Capgemini</span><span>SAP</span><span>Oracle</span><span>Mindtree</span><span>Hexaware</span><span>Mphasis</span>
+                </div>
+              </div>
+              <div class="expand-col">
+                <h4>🔬 Laboratories</h4>
+                <ul>
+                  <li>Web Technologies Lab</li>
+                  <li>Database Management Lab</li>
+                  <li>Network Security Lab</li>
+                  <li>ERP & SAP Lab</li>
+                  <li>Mobile App Development Lab</li>
+                </ul>
+                <h4>💼 Career Opportunities</h4>
+                <ul>
+                  <li>IT Consultant / Project Manager</li>
+                  <li>Systems Analyst</li>
+                  <li>Database Administrator</li>
+                  <li>DevOps Engineer</li>
+                  <li>ERP Implementation Specialist</li>
+                </ul>
+              </div>
+            </div>
+            <h4>🏆 Student Achievements</h4>
+            <p>IT students have developed enterprise-level applications deployed in real companies, won national coding competitions, and achieved multiple cloud certifications (AWS, Azure, GCP).</p>
+          </div>
+        </div>
+      </article>
+
+      <!-- ECE -->
+      <article class="dept-card reveal" id="card-ece">
+        <div class="dept-card-img">
+          <img src="ece department.jpg" alt="Electronics & Communication Engineering"/>
+          <div class="dept-card-badge">ECE</div>
+        </div>
+        <div class="dept-card-body">
+          <h3>Electronics &amp; Communication Engineering</h3>
+          <p>A premier department focused on VLSI design, embedded systems, wireless communications, signal processing, and next-generation 5G networks.</p>
+          <button class="btn-learn" data-dept="ece">Learn More <span class="btn-arrow">↓</span></button>
+        </div>
+        <div class="dept-expand" id="expand-ece">
+          <div class="expand-inner">
+            <div class="expand-grid">
+              <div class="expand-col">
+                <h4>🎯 Vision</h4>
+                <p>To be a centre of excellence in electronics and communication engineering that nurtures globally competent engineers and researchers.</p>
+                <h4>🚀 Mission</h4>
+                <ul>
+                  <li>Provide state-of-the-art electronics design training</li>
+                  <li>Advance research in embedded and wireless technologies</li>
+                  <li>Build industry partnerships with semiconductor leaders</li>
+                </ul>
+                <h4>🏢 Top Recruiters</h4>
+                <div class="recruiter-tags">
+                  <span>Qualcomm</span><span>Intel</span><span>Samsung</span><span>Texas Instruments</span><span>Bosch</span><span>ISRO</span><span>DRDO</span>
+                </div>
+              </div>
+              <div class="expand-col">
+                <h4>🔬 Laboratories</h4>
+                <ul>
+                  <li>VLSI Design Lab</li>
+                  <li>Embedded Systems Lab</li>
+                  <li>Wireless Communication Lab</li>
+                  <li>Signal Processing Lab</li>
+                  <li>Antenna & Microwave Lab</li>
+                </ul>
+                <h4>💼 Career Opportunities</h4>
+                <ul>
+                  <li>VLSI Design Engineer</li>
+                  <li>Embedded Systems Developer</li>
+                  <li>RF / Wireless Engineer</li>
+                  <li>IoT Solutions Architect</li>
+                  <li>Defence & Aerospace Engineer</li>
+                </ul>
+              </div>
+            </div>
+            <h4>🏆 Student Achievements</h4>
+            <p>ECE students have qualified GATE with top ranks, secured placements at Qualcomm and Intel, developed award-winning embedded IoT prototypes, and published IEEE research papers.</p>
+          </div>
+        </div>
+      </article>
+
+      <!-- EEE -->
+      <article class="dept-card reveal" id="card-eee">
+        <div class="dept-card-img">
+          <img src="eee department image.jpg" alt="Electrical & Electronics Engineering"/>
+          <div class="dept-card-badge">EEE</div>
+        </div>
+        <div class="dept-card-body">
+          <h3>Electrical &amp; Electronics Engineering</h3>
+          <p>Powering the future through expertise in power systems, renewable energy, electric vehicles, industrial drives, and smart grid technologies.</p>
+          <button class="btn-learn" data-dept="eee">Learn More <span class="btn-arrow">↓</span></button>
+        </div>
+        <div class="dept-expand" id="expand-eee">
+          <div class="expand-inner">
+            <div class="expand-grid">
+              <div class="expand-col">
+                <h4>🎯 Vision</h4>
+                <p>To nurture skilled electrical engineers who contribute to sustainable energy systems and advance smart power infrastructure globally.</p>
+                <h4>🚀 Mission</h4>
+                <ul>
+                  <li>Train engineers in modern power electronics and control systems</li>
+                  <li>Promote renewable energy and EV research</li>
+                  <li>Foster partnerships with energy and utility companies</li>
+                </ul>
+                <h4>🏢 Top Recruiters</h4>
+                <div class="recruiter-tags">
+                  <span>BHEL</span><span>Siemens</span><span>ABB</span><span>Schneider</span><span>TNEB</span><span>L&T</span><span>Tata Power</span>
+                </div>
+              </div>
+              <div class="expand-col">
+                <h4>🔬 Laboratories</h4>
+                <ul>
+                  <li>Power Systems Lab</li>
+                  <li>Electrical Machines Lab</li>
+                  <li>Renewable Energy Lab</li>
+                  <li>PLC & SCADA Lab</li>
+                  <li>Electric Vehicle Technology Lab</li>
+                </ul>
+                <h4>💼 Career Opportunities</h4>
+                <ul>
+                  <li>Power Systems Engineer</li>
+                  <li>Electrical Design Engineer</li>
+                  <li>Renewable Energy Consultant</li>
+                  <li>Automation Engineer</li>
+                  <li>EV Systems Engineer</li>
+                </ul>
+              </div>
+            </div>
+            <h4>🏆 Student Achievements</h4>
+            <p>EEE students have designed solar-powered microgrid models, won national energy innovation contests, and secured premium placements at Siemens, ABB, and BHEL with packages up to ₹14 LPA.</p>
+          </div>
+        </div>
+      </article>
+
+      <!-- Mechanical -->
+      <article class="dept-card reveal" id="card-mech">
+        <div class="dept-card-img">
+          <img src="mechanical department.jpg" alt="Mechanical Engineering"/>
+          <div class="dept-card-badge">MECH</div>
+        </div>
+        <div class="dept-card-body">
+          <h3>Mechanical Engineering</h3>
+          <p>A comprehensive program spanning thermodynamics, manufacturing, CAD/CAM, robotics, aerospace engineering, and advanced materials science.</p>
+          <button class="btn-learn" data-dept="mech">Learn More <span class="btn-arrow">↓</span></button>
+        </div>
+        <div class="dept-expand" id="expand-mech">
+          <div class="expand-inner">
+            <div class="expand-grid">
+              <div class="expand-col">
+                <h4>🎯 Vision</h4>
+                <p>To produce mechanical engineers with a strong foundation, design thinking, and innovation mindset to solve complex engineering challenges globally.</p>
+                <h4>🚀 Mission</h4>
+                <ul>
+                  <li>Provide hands-on training in design, analysis, and manufacturing</li>
+                  <li>Advance research in robotics and advanced materials</li>
+                  <li>Build industry-ready, safety-conscious engineers</li>
+                </ul>
+                <h4>🏢 Top Recruiters</h4>
+                <div class="recruiter-tags">
+                  <span>Tata Motors</span><span>Ashok Leyland</span><span>HAL</span><span>Larsen & Toubro</span><span>TVS</span><span>Hero MotoCorp</span>
+                </div>
+              </div>
+              <div class="expand-col">
+                <h4>🔬 Laboratories</h4>
+                <ul>
+                  <li>CAD/CAM Lab (CATIA, SolidWorks)</li>
+                  <li>Fluid Mechanics & Machinery Lab</li>
+                  <li>Heat Transfer Lab</li>
+                  <li>Robotics & Automation Lab</li>
+                  <li>Additive Manufacturing (3D Printing) Lab</li>
+                </ul>
+                <h4>💼 Career Opportunities</h4>
+                <ul>
+                  <li>Design / Product Engineer</li>
+                  <li>Manufacturing Process Engineer</li>
+                  <li>Aerospace & Defence Engineer</li>
+                  <li>Robotics Systems Engineer</li>
+                  <li>R&D Engineer (Automotive)</li>
+                </ul>
+              </div>
+            </div>
+            <h4>🏆 Student Achievements</h4>
+            <p>Mechanical students have competed in SAE BAJA India, designed award-winning go-karts, 3D-printed functional prosthetic arms, and placed at top automotive and aerospace companies.</p>
+          </div>
+        </div>
+      </article>
+
+      <!-- Civil -->
+      <article class="dept-card reveal" id="card-civil">
+        <div class="dept-card-img">
+          <img src="civil department.jpg" alt="Civil Engineering"/>
+          <div class="dept-card-badge">CIVIL</div>
+        </div>
+        <div class="dept-card-body">
+          <h3>Civil Engineering</h3>
+          <p>Building tomorrow's infrastructure through expertise in structural engineering, environmental systems, transportation, geotechnical and construction management.</p>
+          <button class="btn-learn" data-dept="civil">Learn More <span class="btn-arrow">↓</span></button>
+        </div>
+        <div class="dept-expand" id="expand-civil">
+          <div class="expand-inner">
+            <div class="expand-grid">
+              <div class="expand-col">
+                <h4>🎯 Vision</h4>
+                <p>To develop civil engineers who can design sustainable, resilient infrastructure that improves quality of life for communities worldwide.</p>
+                <h4>🚀 Mission</h4>
+                <ul>
+                  <li>Deliver rigorous training in structural and environmental engineering</li>
+                  <li>Promote sustainable construction and green building practices</li>
+                  <li>Develop project management and leadership competencies</li>
+                </ul>
+                <h4>🏢 Top Recruiters</h4>
+                <div class="recruiter-tags">
+                  <span>L&T Construction</span><span>TNHB</span><span>CPWD</span><span>DLF</span><span>Shapoorji Pallonji</span><span>Ultratech</span>
+                </div>
+              </div>
+              <div class="expand-col">
+                <h4>🔬 Laboratories</h4>
+                <ul>
+                  <li>Structural Analysis Lab</li>
+                  <li>Concrete Technology Lab</li>
+                  <li>Geotechnical Engineering Lab</li>
+                  <li>Environmental Engineering Lab</li>
+                  <li>Survey & GIS Lab</li>
+                </ul>
+                <h4>💼 Career Opportunities</h4>
+                <ul>
+                  <li>Structural / Design Engineer</li>
+                  <li>Site / Project Manager</li>
+                  <li>Environmental Consultant</li>
+                  <li>Urban Planner / GIS Analyst</li>
+                  <li>Government Services (TNPSC/IES)</li>
+                </ul>
+              </div>
+            </div>
+            <h4>🏆 Student Achievements</h4>
+            <p>Civil students have won ICI and IRC student paper competitions, built earthquake-resistant model structures at national levels, and secured government and private sector positions with distinction.</p>
+          </div>
+        </div>
+      </article>
+
+    </div><!-- /dept-grid -->
+  </div>
+</section>
+
+<!-- ═══════════════════ LAB GALLERY ═══════════════════ -->
+<section class="gallery-section" id="labs">
+  <div class="container">
+    <div class="section-header reveal">
+      <span class="section-tag">Infrastructure</span>
+      <h2 class="section-title">World-Class <em>Laboratories</em></h2>
+      <p class="section-sub">Click any image to explore our state-of-the-art research and teaching facilities.</p>
+    </div>
+    <div class="gallery-grid">
+      <div class="gallery-item reveal" data-src="images/lab1.jpg" data-caption="Advanced Computing & AI Laboratory">
+        <img src="ai lab.jpg" alt="Lab 1"/>
+        <div class="gallery-overlay"><span>🔍</span></div>
+      </div>
+      <div class="gallery-item reveal" data-src="images/lab2.jpg" data-caption="Electronics & Embedded Systems Lab">
+        <img src="ece lab.jpg" alt="Lab 2"/>
+        <div class="gallery-overlay"><span>🔍</span></div>
+      </div>
+      <div class="gallery-item reveal" data-src="images/lab3.jpg" data-caption="Mechanical CAD/CAM Design Lab">
+        <img src="mechanical lab.jpg" alt="Lab 3"/>
+        <div class="gallery-overlay"><span>🔍</span></div>
+      </div>
+      <div class="gallery-item reveal" data-src="images/lab4.jpg" data-caption="Structural Engineering & Testing Lab">
+        <img src="testing lab.jpg" alt="Lab 4"/>
+        <div class="gallery-overlay"><span>🔍</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Lightbox -->
+<div class="lightbox" id="lightbox">
+  <button class="lightbox-close" id="lbClose">✕</button>
+  <button class="lightbox-prev" id="lbPrev">‹</button>
+  <button class="lightbox-next" id="lbNext">›</button>
+  <div class="lightbox-inner">
+    <img src="" alt="" id="lbImg"/>
+    <p id="lbCaption"></p>
+  </div>
+</div>
+
+<!-- ═══════════════════ FACULTY ═══════════════════ -->
+<section class="faculty-section" id="faculty">
+  <div class="container">
+    <div class="section-header reveal">
+      <span class="section-tag">Our Mentors</span>
+      <h2 class="section-title">Distinguished <em>Faculty</em></h2>
+      <p class="section-sub">Learn from professors who blend decades of academic research with industry experience.</p>
+    </div>
+    <div class="faculty-grid">
+
+      <div class="faculty-card reveal">
+        <div class="faculty-img-wrap">
+          <img src="faculty 1.jpg" alt="Dr. Rajesh Kumar"/>
+          <div class="faculty-dept-tag">CSE / AI&DS</div>
+        </div>
+        <div class="faculty-info">
+          <h3>Dr. Rajesh Kumar</h3>
+          <p class="faculty-role">Professor & HOD – CSE</p>
+          <p class="faculty-bio">Ph.D. from IIT Madras. 20+ years expertise in Machine Learning and Distributed Systems. Published 60+ papers in IEEE and Springer journals.</p>
+          <div class="faculty-tags"><span>Machine Learning</span><span>Cloud Systems</span><span>IIT Madras</span></div>
+        </div>
+      </div>
+
+      <div class="faculty-card reveal">
+        <div class="faculty-img-wrap">
+          <img src="faculty 2.jpg" alt="Dr. Priya Sharma"/>
+          <div class="faculty-dept-tag">ECE / EEE</div>
+        </div>
+        <div class="faculty-info">
+          <h3>Dr. Priya Sharma</h3>
+          <p class="faculty-role">Associate Professor – ECE</p>
+          <p class="faculty-bio">Ph.D. from NIT Trichy. Specialises in VLSI design and Wireless Communication. Recipient of DST Young Scientist Award 2021.</p>
+          <div class="faculty-tags"><span>VLSI Design</span><span>5G Networks</span><span>NIT Trichy</span></div>
+        </div>
+      </div>
+
+      <div class="faculty-card reveal">
+        <div class="faculty-img-wrap">
+          <img src="faculty 3.jpg" alt="Dr. Anand Venkat"/>
+          <div class="faculty-dept-tag">MECH / CIVIL</div>
+        </div>
+        <div class="faculty-info">
+          <h3>Dr. Anand Venkat</h3>
+          <p class="faculty-role">Professor – Mechanical Engineering</p>
+          <p class="faculty-bio">Ph.D. from Anna University. Expert in Thermal Engineering and Additive Manufacturing. Holds 5 patents and consults for top automotive companies.</p>
+          <div class="faculty-tags"><span>Additive Mfg</span><span>Thermodynamics</span><span>5 Patents</span></div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════════════ PROJECTS ═══════════════════ -->
+<section class="projects-section" id="projects">
+  <div class="container">
+    <div class="section-header reveal">
+      <span class="section-tag">Student Innovation</span>
+      <h2 class="section-title">Landmark <em>Projects</em></h2>
+      <p class="section-sub">Groundbreaking work by our students that is shaping real-world solutions.</p>
+    </div>
+    <div class="projects-grid">
+
+      <div class="project-card reveal">
+        <div class="project-img">
+          <img src="project1.jpg" alt="AI Health Diagnosis"/>
+          <div class="project-dept-tag">AI&DS</div>
+        </div>
+        <div class="project-info">
+          <h4>AI-Powered Health Diagnosis System</h4>
+          <p>Deep learning model achieving 94% accuracy in early-stage cancer detection from medical imaging. Showcased at NASSCOM AI Summit 2024.</p>
+        </div>
+      </div>
+
+      <div class="project-card reveal">
+        <div class="project-img">
+          <img src="project2.jpg" alt="Smart Grid IoT"/>
+          <div class="project-dept-tag">EEE</div>
+        </div>
+        <div class="project-info">
+          <h4>Smart Grid Energy Management</h4>
+          <p>IoT-enabled smart metering and demand forecasting system deployed as a pilot in 200 homes in Madurai district, reducing energy wastage by 30%.</p>
+        </div>
+      </div>
+
+      <div class="project-card reveal">
+        <div class="project-img">
+          <img src="project3.jpg" alt="Autonomous Robot"/>
+          <div class="project-dept-tag">MECH</div>
+        </div>
+        <div class="project-info">
+          <h4>Autonomous Warehouse Robot</h4>
+          <p>LIDAR-guided autonomous robot for warehouse material handling. Winner of Robocon India 2024 regional championship. Patented design under review.</p>
+        </div>
+      </div>
+
+      <div class="project-card reveal">
+        <div class="project-img">
+          <img src="project4.jpg" alt="Green Building"/>
+          <div class="project-dept-tag">CIVIL</div>
+        </div>
+        <div class="project-info">
+          <h4>Zero-Carbon Green Building Model</h4>
+          <p>Award-winning sustainable structure design using recycled materials, passive solar design, and rainwater harvesting. Best Project at ICI Tamil Nadu 2024.</p>
+        </div>
+      </div>
+
+      <div class="project-card reveal">
+        <div class="project-img">
+          <img src="project5.jpg" alt="5G Communication"/>
+          <div class="project-dept-tag">ECE</div>
+        </div>
+        <div class="project-info">
+          <h4>5G-Enabled Rural Connectivity Solution</h4>
+          <p>Low-cost 5G base station prototype enabling high-speed connectivity in remote areas. Published in IEEE Access journal and funded by DST under Rs. 8 lakhs grant.</p>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════════════ CTA ═══════════════════ -->
+<section class="cta-section">
+  <div class="cta-bg">
+    <img src="campus.jpg" alt="Campus"/>
+    <div class="cta-overlay"></div>
+  </div>
+  <div class="container">
+    <div class="cta-content reveal">
+      <span class="section-tag" style="color:var(--gold-light)">Begin Your Journey</span>
+      <h2>Ready to Join Star College?</h2>
+      <p>Applications for the 2025–26 academic year are now open. Secure your seat in Tamil Nadu's premier engineering institution.</p>
+      <div class="cta-btn-row">
+        <a href="admissions.html" class="btn-gold">Apply Now</a>
+        <a href="contact.html" class="btn-outline-white">Contact Us</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════════════ FOOTER ═══════════════════ -->
+<footer class="footer">
+  <div class="footer-top">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="index.html" class="nav-logo">
+            <span class="logo-star">★</span>
+            <span class="logo-text">STAR <em>COLLEGE</em></span>
+          </a>
+          <p>Empowering engineers, innovators and leaders since 1995. Accredited by NBA & NAAC A+.</p>
+          <div class="footer-social">
+            <a href="https://www.linkedin.com/company/star-college/" target="_blank" rel="noopener" aria-label="LinkedIn">in</a>
+            <a href="https://www.instagram.com/starcollegeofficial/" target="_blank" rel="noopener" aria-label="Instagram">IG</a>
+            <a href="https://www.youtube.com/@StarCollegeOfficial" target="_blank" rel="noopener" aria-label="YouTube">YT</a>
+            <a href="https://www.facebook.com/StarCollegeOfficial" target="_blank" rel="noopener" aria-label="Facebook">FB</a>
+          </div>
+        </div>
+
+        <div class="footer-col">
+          <h4>Quick Links</h4>
+          <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About Us</a></li>
+            <li><a href="department.html">Departments</a></li>
+            <li><a href="admissions.html">Admissions</a></li>
+            <li><a href="placements.html">Placements</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4>Departments</h4>
+          <ul>
+            <li><a href="department.html#card-cse">CSE</a></li>
+            <li><a href="department.html#card-aids">AI &amp; Data Science</a></li>
+            <li><a href="department.html#card-it">Information Technology</a></li>
+            <li><a href="department.html#card-ece">ECE</a></li>
+            <li><a href="department.html#card-eee">EEE</a></li>
+            <li><a href="department.html#card-mech">Mechanical</a></li>
+            <li><a href="department.html#card-civil">Civil</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4>Contact Us</h4>
+          <ul class="footer-contact">
+            <li>
+              <span>📍</span>
+              <span>Star Nagar, Madurai – 625 001, Tamil Nadu, India</span>
+            </li>
+            <li>
+              <span>📞</span>
+              <a href="tel:+919876543210">+91 98765 43210</a>
+            </li>
+            <li>
+              <span>✉️</span>
+              <a href="mailto:info@starcollege.edu.in">info@starcollege.edu.in</a>
+            </li>
+            <li>
+              <span>💬</span>
+              <a href="https://wa.me/919876543210" target="_blank" rel="noopener">WhatsApp Us</a>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <div class="container">
+      <p>© 2025 Star College. All Rights Reserved. | Designed with ★ Excellence</p>
+    </div>
+  </div>
+</footer>
+
+<!-- Back to Top -->
+<button class="back-top" id="backTop" aria-label="Back to top">↑</button>
+
+<script src="department.js"></script>
+</body>
+</html>

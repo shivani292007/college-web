@@ -1,0 +1,682 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>About Us | STAR COLLEGE</title>
+  <link rel="stylesheet" href="about.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,600;0,700;1,400;1,600&family=DM+Sans:wght@300;400;500;600&family=DM+Serif+Display:ital@0;1&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+</head>
+<body>
+
+  <!-- NAV BAR -->
+  <nav class="navbar" id="navbar">
+    <div class="nav-inner">
+      <a href="#" class="nav-logo">
+        <span class="logo-star">★</span> STAR COLLEGE
+      </a>
+      <ul class="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html" class="active">About us</a></li>
+        <li><a href="department.html">Departments</a></li>
+        <li><a href="admissions.html">Admissions</a></li>
+        <li><a href="placements.html">Placements</a></li>
+        <li><a href="contact.html">Contact</a></li>
+        <li><a href="admissions.html" class="nav-cta">Apply Now</a></li>
+      </ul>
+      <button class="hamburger" id="hamburger" aria-label="Menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- HERO SECTION -->
+  <section class="hero" id="hero">
+    <div class="hero-bg">
+      <div class="hero-overlay"></div>
+      <div class="hero-particles" id="particles"></div>
+    </div>
+    <div class="hero-content">
+      <div class="breadcrumb">
+        <a href="#">Home</a>
+        <i class="fa-solid fa-chevron-right"></i>
+        <span>About Us</span>
+      </div>
+      <h1 class="hero-title">
+        <span class="hero-title-line">About</span>
+        <span class="hero-title-line accent">STAR COLLEGE</span>
+      </h1>
+      <p class="hero-subtitle">
+        Shaping Tomorrow's Leaders Through Academic Excellence,<br />
+        Innovation, and Unwavering Integrity Since 1995
+      </p>
+      <div class="hero-tags">
+        <span class="tag">NAAC A++ Accredited</span>
+        <span class="tag">Ranked #1 in the Region</span>
+        <span class="tag">30+ Years of Excellence</span>
+      </div>
+    </div>
+    <div class="hero-scroll">
+      <div class="scroll-indicator">
+        <div class="scroll-dot"></div>
+      </div>
+      <span>Scroll to Explore</span>
+    </div>
+  </section>
+
+  <!-- COLLEGE OVERVIEW -->
+  <section class="section overview" id="overview">
+    <div class="container">
+      <div class="section-label">Our Story</div>
+      <div class="overview-grid">
+        <div class="overview-image-wrap reveal-left">
+          <div class="overview-img-card">
+            <div class="overview-img-main" style="background: linear-gradient(135deg, #0a2342 0%, #1a4a7a 50%, #c9a84c 100%);">
+              <div class="img-overlay-text">
+                <span class="est-year">Est.</span>
+                <span class="est-num">1995</span>
+              </div>
+            </div>
+            <div class="overview-img-badge">
+              <i class="fa-solid fa-award"></i>
+              <span>30+ Years of Excellence</span>
+            </div>
+          </div>
+          <div class="overview-stat-chips">
+            <div class="chip"><i class="fa-solid fa-graduation-cap"></i> 50,000+ Alumni</div>
+            <div class="chip"><i class="fa-solid fa-trophy"></i> 200+ Awards</div>
+          </div>
+        </div>
+
+        <div class="overview-content reveal-right">
+          <h2 class="section-heading">A Legacy of Academic <em>Brilliance</em></h2>
+          <p class="overview-lead">Founded in 1995, STAR COLLEGE has grown from a visionary institution to one of the most respected centres of higher learning in the country — blending classical academic rigor with forward-thinking innovation.</p>
+          <div class="overview-tabs">
+            <button class="tab-btn active" data-tab="history">History</button>
+            <button class="tab-btn" data-tab="growth">Growth</button>
+            <button class="tab-btn" data-tab="philosophy">Philosophy</button>
+          </div>
+          <div class="tab-content active" id="tab-history">
+            <p>STAR COLLEGE was established in 1995 by visionary educationist Dr. Ramachandran Pillai with a singular mission: to provide world-class education rooted in Indian values. Starting with just three departments and 300 students in a modest campus in the heart of the city, the college rapidly earned a reputation for academic rigour and student-centric learning.</p>
+            <p>Through the late 1990s and early 2000s, STAR COLLEGE expanded its offerings to include Engineering, Management, Sciences, and Humanities — becoming a fully integrated multi-disciplinary institution that attracted students from across the nation.</p>
+          </div>
+          <div class="tab-content" id="tab-growth">
+            <p>From 300 students in 1995, STAR COLLEGE today serves over 15,000 students across 40+ programmes. The campus has expanded to 120 acres, housing state-of-the-art research centres, innovation labs, and world-class residential facilities. Industry partnerships with Fortune 500 companies have transformed placement outcomes, achieving a 97% placement rate.</p>
+            <p>The institution now boasts 8 Schools of Study, 3 dedicated Research Institutes, and collaborations with 50+ universities across 30 countries — cementing its stature as a globally recognised centre of excellence.</p>
+          </div>
+          <div class="tab-content" id="tab-philosophy">
+            <p>STAR COLLEGE's educational philosophy is rooted in the belief that knowledge must serve humanity. We cultivate not just technically proficient graduates, but holistic individuals equipped with ethical grounding, critical thinking, and the courage to challenge convention.</p>
+            <p>Our pedagogy blends project-based learning, industry immersion, cross-disciplinary research, and social engagement — ensuring every STAR graduate carries both competence and conscience into a complex, rapidly changing world.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- VISION & MISSION -->
+  <section class="section vm-section" id="vision-mission">
+    <div class="vm-bg-pattern"></div>
+    <div class="container">
+      <div class="section-label">Purpose & Direction</div>
+      <h2 class="section-heading centered">Vision <em>&</em> Mission</h2>
+      <p class="section-sub centered">The guiding principles that illuminate every decision, programme, and pursuit at STAR COLLEGE.</p>
+      <div class="vm-grid">
+        <div class="vm-card vision-card reveal-up">
+          <div class="vm-card-icon">
+            <i class="fa-solid fa-eye"></i>
+          </div>
+          <div class="vm-card-glow"></div>
+          <h3>Our Vision</h3>
+          <p>To be a globally recognised institution of academic excellence that empowers students to become innovative thinkers, compassionate leaders, and responsible citizens — driving sustainable progress for society and the world.</p>
+          <ul class="vm-list">
+            <li><i class="fa-solid fa-star"></i> Global academic leadership</li>
+            <li><i class="fa-solid fa-star"></i> Cutting-edge research culture</li>
+            <li><i class="fa-solid fa-star"></i> World-class faculty ecosystem</li>
+            <li><i class="fa-solid fa-star"></i> Industry-integrated learning</li>
+          </ul>
+        </div>
+        <div class="vm-card mission-card reveal-up" style="animation-delay:0.15s">
+          <div class="vm-card-icon">
+            <i class="fa-solid fa-bullseye"></i>
+          </div>
+          <div class="vm-card-glow"></div>
+          <h3>Our Mission</h3>
+          <p>To provide transformative, student-centred education through innovative pedagogy, rigorous scholarship, and deep industry integration — nurturing graduates equipped to lead, create, and contribute at the highest levels globally.</p>
+          <ul class="vm-list">
+            <li><i class="fa-solid fa-star"></i> Excellence in teaching & learning</li>
+            <li><i class="fa-solid fa-star"></i> Impactful community engagement</li>
+            <li><i class="fa-solid fa-star"></i> Ethical & inclusive environment</li>
+            <li><i class="fa-solid fa-star"></i> Lifelong alumni connection</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CORE VALUES -->
+  <section class="section values-section" id="values">
+    <div class="container">
+      <div class="section-label">What We Stand For</div>
+      <h2 class="section-heading centered">Core <em>Values</em></h2>
+      <p class="section-sub centered">Six pillars that define our culture and guide every interaction within the STAR COLLEGE community.</p>
+      <div class="values-grid">
+        <div class="value-card reveal-up" style="--val-color:#c9a84c">
+          <div class="value-icon"><i class="fa-solid fa-medal"></i></div>
+          <h4>Academic Excellence</h4>
+          <p>Pursuing the highest standards of intellectual rigour across every discipline and programme we offer.</p>
+        </div>
+        <div class="value-card reveal-up" style="--val-color:#3a86ff;animation-delay:0.08s">
+          <div class="value-icon"><i class="fa-solid fa-lightbulb"></i></div>
+          <h4>Innovation</h4>
+          <p>Fostering a culture of creative problem-solving, entrepreneurial thinking, and forward-looking research.</p>
+        </div>
+        <div class="value-card reveal-up" style="--val-color:#06d6a0;animation-delay:0.16s">
+          <div class="value-icon"><i class="fa-solid fa-scale-balanced"></i></div>
+          <h4>Integrity</h4>
+          <p>Upholding honesty, transparency, and ethical conduct as the bedrock of our academic and institutional life.</p>
+        </div>
+        <div class="value-card reveal-up" style="--val-color:#e040fb;animation-delay:0.24s">
+          <div class="value-icon"><i class="fa-solid fa-crown"></i></div>
+          <h4>Leadership</h4>
+          <p>Cultivating the courage, vision, and empathy required to lead effectively in diverse, dynamic contexts.</p>
+        </div>
+        <div class="value-card reveal-up" style="--val-color:#ff6b6b;animation-delay:0.32s">
+          <div class="value-icon"><i class="fa-solid fa-earth-asia"></i></div>
+          <h4>Social Responsibility</h4>
+          <p>Engaging meaningfully with communities and contributing to solutions for society's most pressing challenges.</p>
+        </div>
+        <div class="value-card reveal-up" style="--val-color:#00b4d8;animation-delay:0.40s">
+          <div class="value-icon"><i class="fa-solid fa-rocket"></i></div>
+          <h4>Student Success</h4>
+          <p>Placing student growth, wellbeing, and achievement at the very centre of every institutional decision.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CHAIRMAN'S MESSAGE -->
+  <section class="section message-section chairman-section" id="chairman">
+    <div class="container">
+      <div class="section-label">From the Leadership</div>
+      <h2 class="section-heading centered">Chairman's <em>Message</em></h2>
+      <div class="message-card reveal-up">
+        <div class="message-profile">
+          <div class="profile-avatar chairman-avatar">
+            <span>SR</span>
+          </div>
+          <div class="profile-info">
+            <h3>Dr. Suresh Ramachandran</h3>
+            <span class="profile-title">Chairman, STAR COLLEGE</span>
+            <div class="profile-social">
+              <a href="https://www.linkedin.com"><i class="fa-brands fa-linkedin"></i></a>
+              <a href="#"><i class="fa-solid fa-envelope"></i></a>
+            </div>
+          </div>
+          <div class="profile-quote-mark">"</div>
+        </div>
+        <div class="message-body">
+          <p class="message-highlight">Education is not merely the transmission of knowledge — it is the transformation of a human being.</p>
+          <p>When I founded STAR COLLEGE three decades ago, I carried a simple but profound conviction: that every young person, regardless of background, deserves access to education that challenges, inspires, and empowers them to shape their own destiny and contribute to a better world.</p>
+          <p>Over thirty years, we have remained steadfast in that conviction — even as the world around us has transformed beyond imagination. We have welcomed the digital revolution, embraced global collaboration, invested in research that matters, and built an institution whose graduates occupy leadership positions on every continent.</p>
+          <p>But what fills me with the deepest pride is not the rankings, the awards, or the placement statistics — impressive as these are. What moves me is the sight of our students becoming confident, curious, compassionate human beings. When a STAR graduate writes to say they have started a company that employs 500 people, or led a policy that improved the lives of thousands — that is when I know our purpose has been fulfilled.</p>
+          <p>STAR COLLEGE's best chapters are still being written. I invite every student, every family, and every partner to be part of this continuing story of excellence, impact, and hope.</p>
+          <div class="message-signature">
+            <span>Dr. Suresh Ramachandran</span>
+            <span class="sig-title">Founder & Chairman, STAR COLLEGE</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PRINCIPAL'S MESSAGE -->
+  <section class="section message-section principal-section" id="principal">
+    <div class="container">
+      <h2 class="section-heading centered">Principal's <em>Message</em></h2>
+      <div class="message-card reveal-up">
+        <div class="message-profile">
+          <div class="profile-avatar principal-avatar">
+            <span>PK</span>
+          </div>
+          <div class="profile-info">
+            <h3>Prof. Dr. Priya Krishnamurthy</h3>
+            <span class="profile-title">Principal, STAR COLLEGE</span>
+            <div class="profile-social">
+              <a href="#"><i class="fa-brands fa-linkedin"></i></a>
+              <a href="#"><i class="fa-solid fa-envelope"></i></a>
+            </div>
+          </div>
+          <div class="profile-quote-mark">"</div>
+        </div>
+        <div class="message-body">
+          <p class="message-highlight">Excellence is not a destination — it is the standard we set every single morning when our students walk through these gates.</p>
+          <p>As Principal, I am privileged to steward one of the most dynamic academic communities in the country. Every day at STAR COLLEGE is a testament to what becomes possible when passionate educators meet ambitious, talented students in an environment built for discovery.</p>
+          <p>Our curriculum is continuously evolved in dialogue with industry leaders, alumni, and emerging global trends. We do not merely teach content — we teach students how to think, how to question, how to collaborate, and how to lead in conditions of ambiguity and complexity. These are the skills that define the professionals the world needs most.</p>
+          <p>We are particularly proud of our research culture. STAR COLLEGE students participate in meaningful research from their very first year — working alongside faculty on projects that have national and international implications. Many of our students have filed patents, published in international journals, and presented at global conferences before completing their undergraduate degrees.</p>
+          <p>I warmly invite you to explore our programmes, speak with our students and faculty, and see for yourself why STAR COLLEGE is not just an institution — it is a community of extraordinary people committed to extraordinary things.</p>
+          <div class="message-signature">
+            <span>Prof. Dr. Priya Krishnamurthy</span>
+            <span class="sig-title">Principal, STAR COLLEGE</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- TIMELINE -->
+  <section class="section timeline-section" id="timeline">
+    <div class="container">
+      <div class="section-label">Our Journey</div>
+      <h2 class="section-heading centered">Milestones That <em>Defined</em> Us</h2>
+      <p class="section-sub centered">Three decades of growth, achievement, and unwavering commitment to educational excellence.</p>
+      <div class="timeline">
+        <div class="timeline-line"></div>
+        <div class="timeline-item left reveal-up">
+          <div class="tl-dot"><i class="fa-solid fa-flag"></i></div>
+          <div class="tl-card">
+            <span class="tl-year">1995</span>
+            <h4>Foundation & Establishment</h4>
+            <p>STAR COLLEGE is founded by Dr. Suresh Ramachandran with 3 departments, 300 students, and a bold vision for transformative education in India.</p>
+          </div>
+        </div>
+        <div class="timeline-item right reveal-up" style="animation-delay:0.1s">
+          <div class="tl-dot"><i class="fa-solid fa-building-columns"></i></div>
+          <div class="tl-card">
+            <span class="tl-year">1999</span>
+            <h4>University Affiliation & Expansion</h4>
+            <p>Receives permanent affiliation with the State University. Engineering and Management programmes launched, enrollment surpasses 2,000 students.</p>
+          </div>
+        </div>
+        <div class="timeline-item left reveal-up" style="animation-delay:0.2s">
+          <div class="tl-dot"><i class="fa-solid fa-award"></i></div>
+          <div class="tl-card">
+            <span class="tl-year">2003</span>
+            <h4>First NAAC Accreditation — Grade A</h4>
+            <p>STAR COLLEGE becomes one of the youngest institutions in the region to receive NAAC Grade A accreditation, validating its commitment to quality.</p>
+          </div>
+        </div>
+        <div class="timeline-item right reveal-up" style="animation-delay:0.3s">
+          <div class="tl-dot"><i class="fa-solid fa-flask"></i></div>
+          <div class="tl-card">
+            <span class="tl-year">2007</span>
+            <h4>Research Centre Inauguration</h4>
+            <p>The STAR Centre for Applied Research opens, catalysing 50+ government-funded projects and marking the institution's transition to research-led education.</p>
+          </div>
+        </div>
+        <div class="timeline-item left reveal-up" style="animation-delay:0.4s">
+          <div class="tl-dot"><i class="fa-solid fa-globe"></i></div>
+          <div class="tl-card">
+            <span class="tl-year">2011</span>
+            <h4>International Collaborations</h4>
+            <p>MoUs signed with universities in the USA, UK, Germany, and Singapore. Student exchange and joint research programmes begin, giving STAR a global footprint.</p>
+          </div>
+        </div>
+        <div class="timeline-item right reveal-up" style="animation-delay:0.5s">
+          <div class="tl-dot"><i class="fa-solid fa-microchip"></i></div>
+          <div class="tl-card">
+            <span class="tl-year">2015</span>
+            <h4>Smart Campus Initiative</h4>
+            <p>Comprehensive digital transformation — smart classrooms, IoT-enabled campus management, and a dedicated Innovation & Entrepreneurship Cell launched.</p>
+          </div>
+        </div>
+        <div class="timeline-item left reveal-up" style="animation-delay:0.6s">
+          <div class="tl-dot"><i class="fa-solid fa-star"></i></div>
+          <div class="tl-card">
+            <span class="tl-year">2019</span>
+            <h4>NAAC A++ Re-accreditation</h4>
+            <p>STAR COLLEGE achieves NAAC A++ — the highest grade — and simultaneously enters the NIRF Top 50 rankings for the first time in its history.</p>
+          </div>
+        </div>
+        <div class="timeline-item right reveal-up" style="animation-delay:0.7s">
+          <div class="tl-dot"><i class="fa-solid fa-rocket"></i></div>
+          <div class="tl-card">
+            <span class="tl-year">2022</span>
+            <h4>STAR Innovation Hub Launch</h4>
+            <p>₹50 Crore Innovation Hub inaugurated — housing AI labs, a Biotech centre, a Maker Space, and an incubator that has already birthed 30+ funded startups.</p>
+          </div>
+        </div>
+        <div class="timeline-item left reveal-up" style="animation-delay:0.8s">
+          <div class="tl-dot"><i class="fa-solid fa-trophy"></i></div>
+          <div class="tl-card">
+            <span class="tl-year">2025</span>
+            <h4>30th Anniversary — Ranked #1 in Region</h4>
+            <p>STAR COLLEGE celebrates 30 years of excellence while achieving its highest national ranking (#1 in the region) and launching its landmark International School of Innovation.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ACHIEVEMENTS -->
+  <section class="section achievements-section" id="achievements">
+    <div class="ach-bg"></div>
+    <div class="container">
+      <div class="section-label">Recognition</div>
+      <h2 class="section-heading centered">Achievements <em>&</em> Recognition</h2>
+      <p class="section-sub centered">Decades of commitment to quality, recognised by the nation's foremost academic and industry bodies.</p>
+      <div class="ach-grid">
+        <div class="ach-card reveal-up">
+          <div class="ach-icon"><i class="fa-solid fa-award"></i></div>
+          <h4>Awards</h4>
+          <ul>
+            <li>Best Engineering College of the Year — 2024</li>
+            <li>Excellence in Innovation — DST National Award</li>
+            <li>Best Placement Record — AICTE 2023</li>
+            <li>Outstanding Research Contribution — CSIR</li>
+            <li>Green Campus Award — Ministry of Environment</li>
+          </ul>
+        </div>
+        <div class="ach-card reveal-up" style="animation-delay:0.1s">
+          <div class="ach-icon"><i class="fa-solid fa-ranking-star"></i></div>
+          <h4>Rankings</h4>
+          <ul>
+            <li>NIRF Top 50 — Engineering Category 2024</li>
+            <li>#1 Regional University — QS India 2024</li>
+            <li>Top 10 Placements — Times Engineering Survey</li>
+            <li>India Today Top 25 — Technology Institutions</li>
+            <li>Outlook Top 20 — Best Private Colleges</li>
+          </ul>
+        </div>
+        <div class="ach-card reveal-up" style="animation-delay:0.2s">
+          <div class="ach-icon"><i class="fa-solid fa-certificate"></i></div>
+          <h4>Accreditations</h4>
+          <ul>
+            <li>NAAC A++ Accreditation (Highest Grade)</li>
+            <li>NBA Accreditation — 8 Programmes</li>
+            <li>ISO 21001:2018 — Educational Excellence</li>
+            <li>UGC Autonomous Status — 2010</li>
+            <li>ABET International Recognition</li>
+          </ul>
+        </div>
+        <div class="ach-card reveal-up" style="animation-delay:0.3s">
+          <div class="ach-icon"><i class="fa-solid fa-microscope"></i></div>
+          <h4>Research</h4>
+          <ul>
+            <li>₹85 Crore in funded research projects</li>
+            <li>1,200+ publications in Scopus-indexed journals</li>
+            <li>150+ patents filed & 60+ granted</li>
+            <li>12 active DST-funded research centres</li>
+            <li>30+ startups incubated with ₹40Cr+ funding</li>
+          </ul>
+        </div>
+        <div class="ach-card reveal-up" style="animation-delay:0.4s">
+          <div class="ach-icon"><i class="fa-solid fa-handshake"></i></div>
+          <h4>Industry Partnerships</h4>
+          <ul>
+            <li>250+ corporate MoUs — TCS, Infosys, Google, IBM</li>
+            <li>On-campus R&D labs with Microsoft & Intel</li>
+            <li>Amazon Web Services Academy Partner</li>
+            <li>SAP University Alliance Member</li>
+            <li>Cisco Networking Academy Hub</li>
+          </ul>
+        </div>
+        <div class="ach-card reveal-up" style="animation-delay:0.5s">
+          <div class="ach-icon"><i class="fa-solid fa-users"></i></div>
+          <h4>Student Achievements</h4>
+          <ul>
+            <li>Students in ISRO, NASA, WHO programmes</li>
+            <li>National-level hackathon winners — 3 years running</li>
+            <li>3 Padma Shri awardees among alumni</li>
+            <li>IAS/IPS toppers — 15 in the last decade</li>
+            <li>Forbes 30 Under 30 — 6 STAR alumni</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- STATISTICS -->
+  <section class="section stats-section" id="stats">
+    <div class="stats-bg-mesh"></div>
+    <div class="container">
+      <div class="section-label">By The Numbers</div>
+      <h2 class="section-heading centered">STAR COLLEGE <em>At a Glance</em></h2>
+      <div class="stats-grid">
+        <div class="stat-item reveal-up">
+          <div class="stat-icon"><i class="fa-solid fa-user-graduate"></i></div>
+          <div class="stat-num" data-target="15000">0</div>
+          <div class="stat-suffix">+</div>
+          <div class="stat-label">Active Students</div>
+        </div>
+        <div class="stat-item reveal-up" style="animation-delay:0.08s">
+          <div class="stat-icon"><i class="fa-solid fa-chalkboard-user"></i></div>
+          <div class="stat-num" data-target="850">0</div>
+          <div class="stat-suffix">+</div>
+          <div class="stat-label">Expert Faculty</div>
+        </div>
+        <div class="stat-item reveal-up" style="animation-delay:0.16s">
+          <div class="stat-icon"><i class="fa-solid fa-building"></i></div>
+          <div class="stat-num" data-target="250">0</div>
+          <div class="stat-suffix">+</div>
+          <div class="stat-label">Recruiting Companies</div>
+        </div>
+        <div class="stat-item reveal-up" style="animation-delay:0.24s">
+          <div class="stat-icon"><i class="fa-solid fa-flask-vial"></i></div>
+          <div class="stat-num" data-target="45">0</div>
+          <div class="stat-suffix">+</div>
+          <div class="stat-label">Research Labs</div>
+        </div>
+        <div class="stat-item reveal-up" style="animation-delay:0.32s">
+          <div class="stat-icon"><i class="fa-solid fa-briefcase"></i></div>
+          <div class="stat-num" data-target="97">0</div>
+          <div class="stat-suffix">%</div>
+          <div class="stat-label">Placement Rate</div>
+        </div>
+        <div class="stat-item reveal-up" style="animation-delay:0.40s">
+          <div class="stat-icon"><i class="fa-solid fa-earth-americas"></i></div>
+          <div class="stat-num" data-target="50">0</div>
+          <div class="stat-suffix">+</div>
+          <div class="stat-label">Global Partners</div>
+        </div>
+        <div class="stat-item reveal-up" style="animation-delay:0.48s">
+          <div class="stat-icon"><i class="fa-solid fa-file-lines"></i></div>
+          <div class="stat-num" data-target="1200">0</div>
+          <div class="stat-suffix">+</div>
+          <div class="stat-label">Research Publications</div>
+        </div>
+        <div class="stat-item reveal-up" style="animation-delay:0.56s">
+          <div class="stat-icon"><i class="fa-solid fa-people-group"></i></div>
+          <div class="stat-num" data-target="50000">0</div>
+          <div class="stat-suffix">+</div>
+          <div class="stat-label">Alumni Worldwide</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CAMPUS OVERVIEW -->
+  <section class="section campus-section" id="campus">
+    <div class="container">
+      <div class="section-label">Campus Life</div>
+      <h2 class="section-heading centered">World-Class <em>Campus</em></h2>
+      <p class="section-sub centered">120 acres of purpose-built infrastructure designed to inspire excellence and enable discovery.</p>
+      <div class="campus-grid">
+        <div class="campus-card reveal-up">
+          <div class="campus-card-icon" style="--campus-color:#3a86ff"><i class="fa-solid fa-tv"></i></div>
+          <h4>Smart Classrooms</h4>
+          <p>200+ AI-enabled smart classrooms with immersive AV systems, real-time collaboration tools, and adaptive learning technology for a cutting-edge teaching experience.</p>
+        </div>
+        <div class="campus-card reveal-up" style="animation-delay:0.08s">
+          <div class="campus-card-icon" style="--campus-color:#c9a84c"><i class="fa-solid fa-microscope"></i></div>
+          <h4>Research Labs</h4>
+          <p>45+ advanced research laboratories in AI/ML, Robotics, Biotech, Materials Science, and Cyber Security — equipped with industry-grade instruments worth ₹30 Crore.</p>
+        </div>
+        <div class="campus-card reveal-up" style="animation-delay:0.16s">
+          <div class="campus-card-icon" style="--campus-color:#06d6a0"><i class="fa-solid fa-book-open"></i></div>
+          <h4>Central Library</h4>
+          <p>A 3-storey digital library housing 150,000+ physical books, 5 lakh+ e-resources, 200+ international journal subscriptions, and a 24×7 digital access portal.</p>
+        </div>
+        <div class="campus-card reveal-up" style="animation-delay:0.24s">
+          <div class="campus-card-icon" style="--campus-color:#e040fb"><i class="fa-solid fa-house"></i></div>
+          <h4>Residential Hostels</h4>
+          <p>Fully air-conditioned hostels for 4,000+ students with WiFi, dining, recreation, medical facilities, and round-the-clock security — a safe and vibrant home away from home.</p>
+        </div>
+        <div class="campus-card reveal-up" style="animation-delay:0.32s">
+          <div class="campus-card-icon" style="--campus-color:#ff6b6b"><i class="fa-solid fa-futbol"></i></div>
+          <h4>Sports Complex</h4>
+          <p>Olympic-standard sports complex featuring cricket ground, football field, basketball & tennis courts, swimming pool, indoor stadium, and a fully equipped gymnasium.</p>
+        </div>
+        <div class="campus-card reveal-up" style="animation-delay:0.40s">
+          <div class="campus-card-icon" style="--campus-color:#00b4d8"><i class="fa-solid fa-lightbulb"></i></div>
+          <h4>Innovation Hub</h4>
+          <p>The ₹50 Crore STAR Innovation Hub is home to a startup incubator, design studio, maker space, AI computing cluster, and dedicated entrepreneurship mentoring programmes.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- WHY STAR COLLEGE -->
+  <section class="section why-section" id="why">
+    <div class="why-bg"></div>
+    <div class="container">
+      <div class="section-label">Our Differentiators</div>
+      <h2 class="section-heading centered">Why Choose <em>STAR COLLEGE?</em></h2>
+      <p class="section-sub centered">What makes STAR COLLEGE the preferred choice of the nation's brightest students and most respected employers.</p>
+      <div class="why-grid">
+        <div class="why-card reveal-up">
+          <div class="why-num">01</div>
+          <div class="why-icon"><i class="fa-solid fa-industry"></i></div>
+          <h4>Industry-Oriented Curriculum</h4>
+          <p>Courses co-designed with industry leaders from TCS, Google, Amazon, and IBM — ensuring graduates are job-ready from day one with skills that matter in the real world.</p>
+          <div class="why-card-hover-line"></div>
+        </div>
+        <div class="why-card reveal-up" style="animation-delay:0.08s">
+          <div class="why-num">02</div>
+          <div class="why-icon"><i class="fa-solid fa-chalkboard-user"></i></div>
+          <h4>Experienced & Passionate Faculty</h4>
+          <p>850+ faculty members — including PhDs from IITs, IIMs, and top international universities — bringing deep expertise, industry experience, and genuine passion for teaching.</p>
+          <div class="why-card-hover-line"></div>
+        </div>
+        <div class="why-card reveal-up" style="animation-delay:0.16s">
+          <div class="why-num">03</div>
+          <div class="why-icon"><i class="fa-solid fa-briefcase"></i></div>
+          <h4>Exceptional Placement Record</h4>
+          <p>97% placement rate with an average package of ₹8.5 LPA and top packages exceeding ₹42 LPA. Our 250+ recruiting companies include the world's most admired employers.</p>
+          <div class="why-card-hover-line"></div>
+        </div>
+        <div class="why-card reveal-up" style="animation-delay:0.24s">
+          <div class="why-num">04</div>
+          <div class="why-icon"><i class="fa-solid fa-flask"></i></div>
+          <h4>Research Opportunities</h4>
+          <p>Students engage with live research from Year 1. With ₹85 Crore in funded projects, 45+ labs, and 150+ patents, STAR COLLEGE is where great ideas become real innovations.</p>
+          <div class="why-card-hover-line"></div>
+        </div>
+        <div class="why-card reveal-up" style="animation-delay:0.32s">
+          <div class="why-num">05</div>
+          <div class="why-icon"><i class="fa-solid fa-globe"></i></div>
+          <h4>Global Exposure</h4>
+          <p>Study abroad, internships, and collaborative research with 50+ partner universities in 30 countries — giving every STAR student a genuinely international perspective and network.</p>
+          <div class="why-card-hover-line"></div>
+        </div>
+        <div class="why-card reveal-up" style="animation-delay:0.40s">
+          <div class="why-num">06</div>
+          <div class="why-icon"><i class="fa-solid fa-heart-pulse"></i></div>
+          <h4>Holistic Student Development</h4>
+          <p>From world-class sports facilities to cultural fests, mental health support, and 100+ student clubs — STAR COLLEGE nurtures the whole person, not just the student.</p>
+          <div class="why-card-hover-line"></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CALL TO ACTION -->
+  <section class="section cta-section" id="cta">
+    <div class="cta-glow"></div>
+    <div class="container cta-inner">
+      <div class="cta-badge"><i class="fa-solid fa-star"></i> Admissions Open 2025–26</div>
+      <h2 class="cta-heading">Begin Your <em>STAR</em> Journey Today</h2>
+      <p class="cta-sub">Join a community of 15,000+ students, 50,000+ alumni, and 850+ faculty members who are transforming themselves — and the world — through the power of exceptional education.</p>
+      <div class="cta-actions">
+        <a href="admissions.html" class="btn btn-primary">
+          <i class="fa-solid fa-pen-to-square"></i> Apply Now
+        </a>
+        <a href="contact.html" class="btn btn-outline">
+          <i class="fa-solid fa-phone"></i> Contact Us
+        </a>
+        <a href="#" class="btn btn-ghost">
+          <i class="fa-solid fa-calendar-days"></i> Schedule a Visit
+        </a>
+      </div>
+      <p class="cta-note">Applications close October 31, 2025 · Need help? Call <strong>1800-STAR-CLG</strong></p>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer" id="footer">
+    <div class="footer-top">
+      <div class="container footer-grid">
+        <div class="footer-brand">
+          <div class="footer-logo"><span class="logo-star">★</span> STAR COLLEGE</div>
+          <p>Shaping minds. Transforming lives. Building the future — one student at a time, since 1995.</p>
+          <div class="footer-social">
+            <a href="https://www.facebook.com" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+            <a href="https://www.instagram.com" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+            <a href="https://www.linkedin.com" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+            <a href="https://www.youtube.com" aria-label="YouTube"><i class="fa-brands fa-youtube"></i></a>
+          </div>
+          <div class="footer-accred">
+            <span class="accred-badge">NAAC A++</span>
+            <span class="accred-badge">NBA</span>
+            <span class="accred-badge">NIRF Top 50</span>
+          </div>
+        </div>
+        <div class="footer-links-col">
+          <h5>Quick Links</h5>
+          <ul>
+            <li><a href="about.html">About Us</a></li>
+            <li><a href="department.html">Departments</a></li>
+            <li><a href="admissions.html">Admissions</a></li>
+            <li><a href="placements.html">Placement</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+        </div>
+        <div class="footer-links-col">
+          <h5>Academics</h5>
+          <ul>
+            <li><a href="#">School of Engineering</a></li>
+            <li><a href="#">School of Management</a></li>
+            <li><a href="#">School of Sciences</a></li>
+            <li><a href="#">School of Humanities</a></li>
+            <li><a href="#">School of Design</a></li>
+            <li><a href="#">PhD Programmes</a></li>
+            <li><a href="#">Online Learning</a></li>
+          </ul>
+        </div>
+        <div class="footer-contact-col">
+          <h5>Contact Us</h5>
+          <div class="footer-contact-item">
+            <i class="fa-solid fa-location-dot"></i>
+            <span>STAR COLLEGE Campus, Academic Road, Knowledge City, Tamil Nadu — 600 001</span>
+          </div>
+          <div class="footer-contact-item">
+            <i class="fa-solid fa-phone"></i>
+            <span>+91 44 2345 6789</span>
+          </div>
+          <div class="footer-contact-item">
+            <i class="fa-solid fa-envelope"></i>
+            <span>info@starcollege.edu.in</span>
+          </div>
+          <div class="footer-contact-item">
+            <i class="fa-solid fa-clock"></i>
+            <span>Mon–Sat: 9:00 AM – 5:00 PM</span>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <div class="container">
+        <p>© 2025 STAR COLLEGE. All Rights Reserved. | <a href="#">Privacy Policy</a> | <a href="#">Terms of Use</a> | <a href="#">Sitemap</a></p>
+      </div>
+    </div>
+  </footer>
+
+  <button class="back-to-top" id="backToTop" aria-label="Back to top">
+    <i class="fa-solid fa-arrow-up"></i>
+  </button>
+
+  <script src="about.js"></script>
+</body>
+</html>

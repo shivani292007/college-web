@@ -1,0 +1,535 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Admissions 2026 | STAR COLLEGE</title>
+  <link rel="stylesheet" href="admissions.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,600;0,700;1,400&family=DM+Sans:wght@300;400;500;600&family=Rajdhani:wght@500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+</head>
+<body>
+
+<!-- ===== NAVIGATION ===== -->
+<nav class="navbar" id="navbar">
+  <div class="nav-container">
+      <a href="index.html" class="nav-logo">
+        <div class="logo-emblem">
+          <svg width="44" height="44" viewBox="0 0 44 44" fill="none">
+            <polygon points="22,2 26,16 40,16 29,25 33,39 22,30 11,39 15,25 4,16 18,16" fill="none" stroke="url(#starGrad)" stroke-width="1.8"/>
+            <polygon points="22,8 25,17 34,17 27,22 30,31 22,26 14,31 17,22 10,17 19,17" fill="url(#starGrad)" opacity="0.25"/>
+            <defs>
+              <linearGradient id="starGrad" x1="4" y1="2" x2="40" y2="39">
+                <stop offset="0%" stop-color="#C9A84C"/>
+                <stop offset="100%" stop-color="#E8D48B"/>
+              </linearGradient>
+            </defs>
+          </svg>
+        </div>
+        <div class="logo-text">
+          <span class="logo-name">STAR COLLEGE</span>
+          <span class="logo-tagline">of Engineering & Technology</span>
+        </div>
+      </a>
+    <ul class="nav-links" id="navLinks">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="about.html">About</a></li>
+      <li><a href="department.html">Departments</a></li>
+      <li><a href="admissions.html" class="active">Admissions</a></li>
+      <li><a href="placements.html">Placements</a></li>
+      <li><a href="contact.html">Contact</a></li>
+    </ul>
+    <a href="#apply-form" class="nav-cta">Apply Now</a>
+    <button class="hamburger" id="hamburger" aria-label="Toggle menu">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</nav>
+
+<!-- ===== HERO SECTION ===== -->
+<section class="hero" id="hero">
+  <div class="hero-bg">
+    <img src="images/admission-hero.jpg" alt="Star College Campus" />
+    <div class="hero-overlay"></div>
+  </div>
+  <canvas id="particleCanvas"></canvas>
+  <div class="hero-content">
+    <p class="hero-eyebrow reveal-up">ADMISSIONS OPEN 2026–27</p>
+    <h1 class="hero-title reveal-up delay-1">
+      Your Future<br /><span class="gold-text" id="typewriter"></span>
+    </h1>
+    <p class="hero-subtitle reveal-up delay-2">
+      Join STAR COLLEGE and transform your dreams into a successful career.
+    </p>
+    <div class="hero-actions reveal-up delay-3">
+      <a href="#apply-form" class="btn-primary"><i class="fas fa-pen-to-square"></i> Apply Now</a>
+      <a href="brochure.pdf" class="btn-outline" download><i class="fas fa-file-arrow-down"></i> Download Brochure</a>
+      <a href="#courses" class="btn-ghost"><i class="fas fa-compass"></i> Explore Programs</a>
+    </div>
+  </div>
+  <div class="scroll-indicator">
+    <span>Scroll</span>
+    <div class="scroll-line"></div>
+  </div>
+</section>
+
+<!-- ===== COUNTDOWN ===== -->
+<section class="countdown-section" id="countdown-section">
+  <div class="container">
+    <p class="section-label">Don't Miss Out</p>
+    <h2 class="section-title">Admissions Closing In</h2>
+    <div class="countdown-grid">
+      <div class="countdown-card"><span id="cd-days">00</span><label>Days</label></div>
+      <div class="countdown-sep">:</div>
+      <div class="countdown-card"><span id="cd-hours">00</span><label>Hours</label></div>
+      <div class="countdown-sep">:</div>
+      <div class="countdown-card"><span id="cd-minutes">00</span><label>Minutes</label></div>
+      <div class="countdown-sep">:</div>
+      <div class="countdown-card"><span id="cd-seconds">00</span><label>Seconds</label></div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== WHY STAR COLLEGE ===== -->
+<section class="why-section reveal-section" id="why">
+  <div class="container">
+    <p class="section-label">Excellence Redefined</p>
+    <h2 class="section-title">Why Choose <span class="gold-text">STAR COLLEGE</span></h2>
+    <div class="why-grid">
+      <div class="why-card"><div class="why-icon"><i class="fas fa-briefcase"></i></div><h3>98%</h3><p>Placement Rate</p></div>
+      <div class="why-card"><div class="why-icon"><i class="fas fa-building"></i></div><h3>500+</h3><p>Recruiters</p></div>
+      <div class="why-card"><div class="why-icon"><i class="fas fa-chalkboard-teacher"></i></div><h3>100+</h3><p>Faculty Members</p></div>
+      <div class="why-card"><div class="why-icon"><i class="fas fa-flask"></i></div><h3>50+</h3><p>Advanced Labs</p></div>
+      <div class="why-card"><div class="why-icon"><i class="fas fa-handshake"></i></div><h3>∞</h3><p>Industry Collaborations</p></div>
+      <div class="why-card"><div class="why-icon"><i class="fas fa-microscope"></i></div><h3>Research</h3><p>Opportunities</p></div>
+      <div class="why-card"><div class="why-icon"><i class="fas fa-lightbulb"></i></div><h3>Innovation</h3><p>Centre</p></div>
+      <div class="why-card"><div class="why-icon"><i class="fas fa-globe"></i></div><h3>Global</h3><p>Exposure</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== COURSE EXPLORER ===== -->
+<section class="courses-section reveal-section" id="courses">
+  <div class="container">
+    <p class="section-label">Academic Programs</p>
+    <h2 class="section-title">Course <span class="gold-text">Explorer</span></h2>
+    <div class="course-grid" id="courseGrid"></div>
+  </div>
+</section>
+
+<!-- ===== CAREER QUIZ ===== -->
+<section class="quiz-section reveal-section" id="quiz">
+  <div class="container">
+    <p class="section-label">Find Your Path</p>
+    <h2 class="section-title">Career <span class="gold-text">Match Quiz</span></h2>
+    <div class="quiz-wrapper glass-card" id="quizWrapper">
+      <div class="quiz-progress-bar"><div id="quizProgress"></div></div>
+      <div id="quizContainer"></div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== SCHOLARSHIP CHECKER ===== -->
+<section class="scholar-section reveal-section" id="scholarship">
+  <div class="container two-col">
+    <div class="scholar-info">
+      <p class="section-label">Financial Aid</p>
+      <h2 class="section-title">Scholarship<br /><span class="gold-text">Eligibility</span> Checker</h2>
+      <p class="section-sub">STAR COLLEGE is committed to making quality education accessible. Check your scholarship eligibility in seconds.</p>
+      <img src="images/scholarship.jpg" alt="Scholarship" class="side-img" />
+    </div>
+    <div class="scholar-form glass-card">
+      <div class="form-group">
+        <label>12th Percentage (%)</label>
+        <input type="number" id="sc-percent" min="0" max="100" placeholder="e.g. 85" />
+      </div>
+      <div class="form-group">
+        <label>Sports / Cultural Achievement</label>
+        <select id="sc-sports">
+          <option value="none">None</option>
+          <option value="district">District Level</option>
+          <option value="state">State Level</option>
+          <option value="national">National Level</option>
+        </select>
+      </div>
+      <div class="form-group">
+        <label>First Graduate in Family?</label>
+        <select id="sc-firstgen">
+          <option value="no">No</option>
+          <option value="yes">Yes</option>
+        </select>
+      </div>
+      <button class="btn-primary" onclick="checkScholarship()"><i class="fas fa-search"></i> Check Eligibility</button>
+      <div id="scholarResult" class="result-card hidden"></div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== FEE CALCULATOR ===== -->
+<section class="fee-section reveal-section" id="fees">
+  <div class="container">
+    <p class="section-label">Transparent Pricing</p>
+    <h2 class="section-title">Fee <span class="gold-text">Calculator</span></h2>
+    <div class="fee-wrapper glass-card">
+      <div class="fee-inputs">
+        <div class="form-group">
+          <label>Select Course</label>
+          <select id="fee-course">
+            <option value="cse">Computer Science Engineering</option>
+            <option value="aids">AI & Data Science</option>
+            <option value="it">Information Technology</option>
+            <option value="ece">Electronics & Communication</option>
+            <option value="eee">Electrical & Electronics</option>
+            <option value="mech">Mechanical Engineering</option>
+            <option value="civil">Civil Engineering</option>
+          </select>
+        </div>
+        <div class="form-group">
+          <label>Hostel Required?</label>
+          <select id="fee-hostel">
+            <option value="no">No</option>
+            <option value="ac">AC Hostel</option>
+            <option value="nonac">Non-AC Hostel</option>
+          </select>
+        </div>
+        <div class="form-group">
+          <label>Transport Required?</label>
+          <select id="fee-transport">
+            <option value="no">No</option>
+            <option value="yes">Yes</option>
+          </select>
+        </div>
+        <button class="btn-primary" onclick="calculateFee()"><i class="fas fa-calculator"></i> Calculate Fee</button>
+      </div>
+      <div class="fee-result hidden" id="feeResult">
+        <h3>Fee Breakdown</h3>
+        <div class="fee-rows" id="feeRows"></div>
+        <div class="fee-total">
+          <span>Total Annual Fee</span>
+          <strong id="feeTotal">₹0</strong>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== ADMISSION PROCESS ===== -->
+<section class="process-section reveal-section" id="process">
+  <div class="container">
+    <p class="section-label">Step By Step</p>
+    <h2 class="section-title">Admission <span class="gold-text">Process</span></h2>
+    <div class="process-timeline">
+      <div class="process-step"><div class="step-num">01</div><div class="step-body"><h3>Registration</h3><p>Create your online account and fill in basic details.</p></div></div>
+      <div class="process-step"><div class="step-num">02</div><div class="step-body"><h3>Course Selection</h3><p>Browse and select your preferred program.</p></div></div>
+      <div class="process-step"><div class="step-num">03</div><div class="step-body"><h3>Document Upload</h3><p>Submit your academic certificates and ID proof.</p></div></div>
+      <div class="process-step"><div class="step-num">04</div><div class="step-body"><h3>Verification</h3><p>Our team reviews and verifies your documents.</p></div></div>
+      <div class="process-step"><div class="step-num">05</div><div class="step-body"><h3>Fee Payment</h3><p>Complete payment via secure online gateway.</p></div></div>
+      <div class="process-step"><div class="step-num">06</div><div class="step-body"><h3>Admission Confirmed</h3><p>Receive your official admission letter and welcome kit.</p></div></div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== MULTI-STEP APPLICATION FORM ===== -->
+<section class="apply-section reveal-section" id="apply-form">
+  <div class="container">
+    <p class="section-label">Begin Your Journey</p>
+    <h2 class="section-title">Application <span class="gold-text">Form</span></h2>
+    <div class="form-card glass-card">
+      <div class="form-steps-header" id="formStepsHeader"></div>
+      <div class="form-progress-bar"><div id="formProgress"></div></div>
+      <div id="formBody"></div>
+      <div class="form-nav">
+        <button class="btn-outline" id="formPrev" onclick="formNav(-1)">← Previous</button>
+        <button class="btn-primary" id="formNext" onclick="formNav(1)">Next →</button>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== ADMISSION STATUS CHECKER ===== -->
+<section class="status-section reveal-section" id="status">
+  <div class="container">
+    <p class="section-label">Track Your Application</p>
+    <h2 class="section-title">Admission <span class="gold-text">Status</span> Checker</h2>
+    <div class="status-wrapper glass-card">
+      <div class="status-input-row">
+        <input type="text" id="statusId" placeholder="Enter Application ID (e.g. SC2026001)" />
+        <button class="btn-primary" onclick="checkStatus()"><i class="fas fa-search"></i> Track</button>
+      </div>
+      <div id="statusResult" class="hidden"></div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== BOOK A COUNSELLOR ===== -->
+<section class="counsel-section reveal-section" id="counsellor">
+  <div class="container two-col">
+    <div class="counsel-info">
+      <p class="section-label">Expert Guidance</p>
+      <h2 class="section-title">Book a<br /><span class="gold-text">Counsellor</span> Session</h2>
+      <p class="section-sub">Our experienced counsellors will guide you in choosing the right program and build your career roadmap.</p>
+      <img src="images/student-counselling.jpg" alt="Counselling" class="side-img" />
+    </div>
+    <div class="counsel-form glass-card">
+      <div class="form-group">
+        <label>Student Name</label>
+        <input type="text" id="cs-name" placeholder="Your full name" />
+      </div>
+      <div class="form-group">
+        <label>Phone Number</label>
+        <input type="tel" id="cs-phone" placeholder="+91 XXXXX XXXXX" />
+      </div>
+      <div class="form-group">
+        <label>Course Interest</label>
+        <select id="cs-course">
+          <option>Computer Science Engineering</option>
+          <option>AI & Data Science</option>
+          <option>Information Technology</option>
+          <option>Electronics & Communication</option>
+          <option>Electrical & Electronics</option>
+          <option>Mechanical Engineering</option>
+          <option>Civil Engineering</option>
+        </select>
+      </div>
+      <div class="form-group">
+        <label>Preferred Date</label>
+        <input type="date" id="cs-date" />
+      </div>
+      <div class="form-group">
+        <label>Preferred Time</label>
+        <select id="cs-time">
+          <option>9:00 AM – 10:00 AM</option>
+          <option>10:00 AM – 11:00 AM</option>
+          <option>11:00 AM – 12:00 PM</option>
+          <option>2:00 PM – 3:00 PM</option>
+          <option>3:00 PM – 4:00 PM</option>
+          <option>4:00 PM – 5:00 PM</option>
+        </select>
+      </div>
+      <button class="btn-primary" onclick="bookCounsellor()"><i class="fas fa-calendar-check"></i> Book Session</button>
+    </div>
+  </div>
+</section>
+
+<!-- ===== CAMPUS EXPERIENCE ===== -->
+<section class="campus-section reveal-section" id="campus">
+  <div class="container">
+    <p class="section-label">Life at STAR COLLEGE</p>
+    <h2 class="section-title">Campus <span class="gold-text">Experience</span></h2>
+    <div class="campus-grid">
+      <div class="campus-card"><img src="library.jpg" alt="Library" /><div class="campus-overlay"><h3>Library</h3><p>50,000+ volumes & digital resources</p></div></div>
+      <div class="campus-card"><img src="research lab.jpg" alt="Research Lab" /><div class="campus-overlay"><h3>Research Lab</h3><p>State-of-the-art research facilities</p></div></div>
+      <div class="campus-card"><img src="hostel.jpg" alt="Hostel" /><div class="campus-overlay"><h3>Hostel</h3><p>Comfortable, secure accommodation</p></div></div>
+      <div class="campus-card"><img src="sports court.jpg" alt="Sports Complex" /><div class="campus-overlay"><h3>Sports Complex</h3><p>World-class indoor & outdoor sports</p></div></div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== STUDENT SUCCESS STORIES ===== -->
+<section class="testimonials-section reveal-section" id="testimonials">
+  <div class="container">
+    <p class="section-label">Inspiring Journeys</p>
+    <h2 class="section-title">Student <span class="gold-text">Success Stories</span></h2>
+    <div class="testimonial-slider" id="testimonialSlider">
+      <div class="testimonial-track" id="testimonialTrack">
+        <div class="testimonial-card">
+          <img src="images/student1.jpg" alt="Student 1" class="student-img" />
+          <div class="student-badge"><i class="fas fa-star"></i> Google</div>
+          <h3>Arjun Mehta</h3>
+          <p class="package">₹28 LPA Package</p>
+          <p class="story">"STAR COLLEGE gave me the platform to compete globally. The faculty and labs were world-class, and the placement cell never gave up on me."</p>
+          <div class="stars"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i></div>
+        </div>
+        <div class="testimonial-card">
+          <img src="images/student2.jpg" alt="Student 2" class="student-img" />
+          <div class="student-badge"><i class="fas fa-star"></i> Microsoft</div>
+          <h3>Priya Rajan</h3>
+          <p class="package">₹32 LPA Package</p>
+          <p class="story">"The AI & Data Science program here is exceptional. The hands-on projects and industry mentors shaped me into a confident engineer."</p>
+          <div class="stars"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i></div>
+        </div>
+        <div class="testimonial-card">
+          <img src="images/student3.jpg" alt="Student 3" class="student-img" />
+          <div class="student-badge"><i class="fas fa-star"></i> Amazon</div>
+          <h3>Karthik Suresh</h3>
+          <p class="package">₹24 LPA Package</p>
+          <p class="story">"From a small town to Amazon — STAR COLLEGE made this possible. The placement training and mock interviews were absolutely transformative."</p>
+          <div class="stars"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i></div>
+        </div>
+      </div>
+      <div class="slider-controls">
+        <button onclick="sliderNav(-1)" class="slider-btn"><i class="fas fa-chevron-left"></i></button>
+        <div class="slider-dots" id="sliderDots"></div>
+        <button onclick="sliderNav(1)" class="slider-btn"><i class="fas fa-chevron-right"></i></button>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== PARENT INFORMATION ===== -->
+<section class="parent-section reveal-section" id="parents">
+  <div class="container">
+    <p class="section-label">For Parents</p>
+    <h2 class="section-title">Parent <span class="gold-text">Information</span></h2>
+    <div class="parent-grid">
+      <div class="parent-card"><i class="fas fa-shield-halved"></i><h3>Campus Safety</h3><p>24×7 CCTV surveillance, security personnel, and biometric access.</p></div>
+      <div class="parent-card"><i class="fas fa-bed"></i><h3>Hostel Facilities</h3><p>AC & Non-AC rooms, mess, laundry, wi-fi & medical support.</p></div>
+      <div class="parent-card"><i class="fas fa-bus"></i><h3>Transport Facilities</h3><p>GPS-tracked buses covering major routes across Tamil Nadu.</p></div>
+      <div class="parent-card"><i class="fas fa-briefcase"></i><h3>Placement Support</h3><p>Dedicated placement cell with 500+ companies visiting annually.</p></div>
+      <div class="parent-card"><i class="fas fa-book-open"></i><h3>Academic Mentoring</h3><p>Personal faculty mentor for every student throughout the program.</p></div>
+      <div class="parent-card"><i class="fas fa-heart-pulse"></i><h3>Student Welfare</h3><p>Counselling centre, medical facility, and peer support programs.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== TRANSPORT ROUTES ===== -->
+<section class="transport-section reveal-section" id="transport">
+  <div class="container">
+    <p class="section-label">Campus Connectivity</p>
+    <h2 class="section-title">Transport <span class="gold-text">Routes</span></h2>
+    <div class="transport-grid">
+      <div class="transport-card"><i class="fas fa-location-dot"></i><h3>Chennai</h3><p>Daily express service — 6:00 AM departure</p></div>
+      <div class="transport-card"><i class="fas fa-location-dot"></i><h3>Coimbatore</h3><p>Twice daily — 6:30 AM & 7:00 AM</p></div>
+      <div class="transport-card"><i class="fas fa-location-dot"></i><h3>Madurai</h3><p>Early morning service — 5:45 AM</p></div>
+      <div class="transport-card"><i class="fas fa-location-dot"></i><h3>Salem</h3><p>Direct route — 6:15 AM departure</p></div>
+      <div class="transport-card"><i class="fas fa-location-dot"></i><h3>Trichy</h3><p>Multiple pick-up points — 6:00 AM</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== FAQ ===== -->
+<section class="faq-section reveal-section" id="faq">
+  <div class="container">
+    <p class="section-label">Quick Answers</p>
+    <h2 class="section-title">Frequently Asked <span class="gold-text">Questions</span></h2>
+    <div class="faq-list" id="faqList"></div>
+  </div>
+</section>
+
+<!-- ===== CTA SECTION ===== -->
+<section class="cta-section" id="cta">
+  <div class="cta-bg"><img src="graduation.jpg" alt="Graduation" /><div class="cta-overlay"></div></div>
+  <div class="cta-content container">
+    <h2 class="cta-title">Become Part of the<br /><span class="gold-text">STAR COLLEGE Legacy</span></h2>
+    <p>Over 10,000 alumni shaping the world. Your chapter begins today.</p>
+    <div class="cta-actions">
+      <a href="#apply-form" class="btn-primary"><i class="fas fa-pen-to-square"></i> Apply Now</a>
+      <a href="contact.html" class="btn-outline"><i class="fas fa-phone"></i> Contact Admissions</a>
+      <a href="brochure.pdf" class="btn-ghost" download><i class="fas fa-file-arrow-down"></i> Download Brochure</a>
+    </div>
+  </div>
+</section>
+
+<!-- ===== CONTACT ADMISSIONS ===== -->
+<section class="contact-section reveal-section" id="contact-admissions">
+  <div class="container">
+    <p class="section-label">Reach Us</p>
+    <h2 class="section-title">Contact <span class="gold-text">Admissions Office</span></h2>
+    <div class="contact-grid">
+      <div class="contact-card"><i class="fas fa-phone"></i><h3>Phone</h3>
+        <a href="tel:+919876543210">+91 98765 43210</a>
+        <a href="tel:+919123456780">+91 91234 56780</a>
+      </div>
+      <div class="contact-card"><i class="fas fa-envelope"></i><h3>Email</h3>
+        <a href="mailto:admissions@starcollege.edu.in">admissions@starcollege.edu.in</a>
+        <a href="mailto:info@starcollege.edu.in">info@starcollege.edu.in</a>
+      </div>
+      <div class="contact-card whatsapp-card">
+        <i class="fab fa-whatsapp"></i><h3>WhatsApp</h3>
+        <a href="https://wa.me/919876543210" target="_blank">Chat with Us</a>
+      </div>
+      <div class="contact-card social-card"><h3>Follow Us</h3>
+        <div class="social-links">
+          <a href="https://www.linkedin.com/company/star-college/" target="_blank" class="soc linkedin"><i class="fab fa-linkedin-in"></i></a>
+          <a href="https://www.instagram.com/starcollegeofficial/" target="_blank" class="soc instagram"><i class="fab fa-instagram"></i></a>
+          <a href="https://www.youtube.com/@StarCollegeOfficial" target="_blank" class="soc youtube"><i class="fab fa-youtube"></i></a>
+          <a href="https://www.facebook.com/StarCollegeOfficial" target="_blank" class="soc facebook"><i class="fab fa-facebook-f"></i></a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== FOOTER ===== -->
+<footer class="site-footer">
+  <div class="container footer-grid">
+    <div class="footer-brand">
+      <a href="index.html" class="nav-logo footer-logo"><span class="logo-star">★</span><span class="logo-text">STAR<span>COLLEGE</span></span></a>
+      <p>Shaping brilliant minds since 1998. A legacy of excellence, innovation, and leadership.</p>
+      <div class="social-links mt1">
+        <a href="https://www.linkedin.com/company/star-college/" target="_blank" class="soc linkedin"><i class="fab fa-linkedin-in"></i></a>
+        <a href="https://www.instagram.com/starcollegeofficial/" target="_blank" class="soc instagram"><i class="fab fa-instagram"></i></a>
+        <a href="https://www.youtube.com/@StarCollegeOfficial" target="_blank" class="soc youtube"><i class="fab fa-youtube"></i></a>
+        <a href="https://www.facebook.com/StarCollegeOfficial" target="_blank" class="soc facebook"><i class="fab fa-facebook-f"></i></a>
+      </div>
+    </div>
+    <div class="footer-col">
+      <h4>Quick Links</h4>
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About Us</a></li>
+        <li><a href="department.html">Departments</a></li>
+        <li><a href="admissions.html">Admissions</a></li>
+        <li><a href="placements.html">Placements</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </div>
+    <div class="footer-col">
+      <h4>Admissions Office</h4>
+      <p><i class="fas fa-phone"></i> <a href="tel:+919876543210">+91 98765 43210</a></p>
+      <p><i class="fas fa-phone"></i> <a href="tel:+919123456780">+91 91234 56780</a></p>
+      <p><i class="fas fa-envelope"></i> <a href="mailto:admissions@starcollege.edu.in">admissions@starcollege.edu.in</a></p>
+      <p><i class="fas fa-location-dot"></i> Trichy, Tamil Nadu, India</p>
+      <a href="brochure.pdf" download class="btn-outline small mt1"><i class="fas fa-file-arrow-down"></i> Download Brochure</a>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <p>© 2026 STAR COLLEGE. All Rights Reserved. Designed with ★ Excellence.</p>
+  </div>
+</footer>
+
+<!-- ===== CHATBOT ===== -->
+<div class="chatbot-toggle" id="chatbotToggle" onclick="toggleChatbot()">
+  <i class="fas fa-comments"></i>
+  <span class="chat-badge">1</span>
+</div>
+<div class="chatbot-window glass-card" id="chatbotWindow">
+  <div class="chat-header">
+    <div class="chat-avatar"><i class="fas fa-robot"></i></div>
+    <div><h4>Star Assistant</h4><p>Online · Admission Help</p></div>
+    <button onclick="toggleChatbot()" class="chat-close"><i class="fas fa-times"></i></button>
+  </div>
+  <div class="chat-messages" id="chatMessages">
+    <div class="chat-msg bot">Hi! I'm your STAR COLLEGE Admission Assistant. How can I help you today?</div>
+    <div class="chat-quick-replies" id="chatQuickReplies">
+      <button onclick="chatAsk('Admission Process')">Admission Process</button>
+      <button onclick="chatAsk('Fees')">Fees</button>
+      <button onclick="chatAsk('Hostel')">Hostel</button>
+      <button onclick="chatAsk('Scholarships')">Scholarships</button>
+      <button onclick="chatAsk('Placements')">Placements</button>
+    </div>
+  </div>
+  <div class="chat-input-row">
+    <input type="text" id="chatInput" placeholder="Type your question..." onkeydown="if(event.key==='Enter')chatSend()" />
+    <button onclick="chatSend()"><i class="fas fa-paper-plane"></i></button>
+  </div>
+</div>
+
+<!-- ===== COUNSELLOR CONFIRMATION POPUP ===== -->
+<div class="popup-overlay hidden" id="counselPopup">
+  <div class="popup-card glass-card">
+    <div class="popup-icon"><i class="fas fa-circle-check"></i></div>
+    <h3>Session Booked!</h3>
+    <p id="popupMessage">Your counselling session has been confirmed. Our team will contact you shortly.</p>
+    <button class="btn-primary" onclick="closePopup()">Close</button>
+  </div>
+</div>
+
+<!-- ===== BACK TO TOP ===== -->
+<button class="back-to-top hidden" id="backToTop" onclick="window.scrollTo({top:0,behavior:'smooth'})">
+  <i class="fas fa-chevron-up"></i>
+</button>
+
+<script src="admissions.js"></script>
+</body>
+</html>
